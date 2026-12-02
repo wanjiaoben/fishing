@@ -45,3 +45,7 @@ HB-389 / BR-2026-053 (2026-11-26)：仅新增当日海况新闻卡，四语链�
 HB-417 / BR-2026-057 (2026-11-27)：仅新增当日海况新闻卡，四语链主站，ko/th沿现有英文回退；旧卡及组件逻辑保留。
 
 BR-2026-060 / BR-2026-060 (2026-11-28)：仅新增当日海况新闻卡，四语链主站，ko/th沿现有英文回退；旧卡及组件逻辑保留。
+
+
+## HB-504 / HB-506 / Muse-1201-2 | 2026-12-02
+Approved fishing public copy only: remove withdrawn method, specify yellowfin, conditional sashimi, remove telephone schema, link cancellation policy, update six-language FAQ capacity and cancellation tiers, and half-day 80,000 including equipment. Full-day 130,000 plus equipment 10,000/person, night/shared plans and payment logic unchanged. Five short capacity labels await approved copy per task exception. Targeted checks pass; release receipt in handoff.
