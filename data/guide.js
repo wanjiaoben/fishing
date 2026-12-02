@@ -126,12 +126,12 @@ const GUIDE = {
       season_ja: "春〜夏",
       season_zh: "春夏",
       season_en: "Spring–Summer",
-      method_ja: ["ジギング", "トローリング"],
-      method_zh: ["铁板钓", "拖钓"],
-      method_en: ["Jigging", "Trolling"],
-      desc_ja: "沖縄近海を回遊するキハダマグロ。ジギングやトローリングで狙います。その速さと力強さは青物の中でも最高峰。",
-      desc_zh: "在冲绳近海洄游的黄鳍金枪鱼，铁板钓和拖钓均可狙击。速度与力量在青物中堪称巅峰。",
-      desc_en: "Yellowfin tuna patrol Okinawa's offshore waters. Jigging and trolling both produce. Speed and power — top tier among pelagics."
+      method_ja: ["ジギング"],
+      method_zh: ["铁板钓"],
+      method_en: ["Jigging"],
+      desc_ja: "沖縄近海を回遊するキハダマグロ。その速さと力強さは青物の中でも最高峰。",
+      desc_zh: "在冲绳近海洄游的黄鳍金枪鱼，速度与力量在青物中堪称巅峰。",
+      desc_en: "Yellowfin tuna patrol Okinawa's offshore waters. Speed and power — top tier among pelagics."
     },
     {
       id: "akajin",
@@ -226,17 +226,6 @@ const GUIDE = {
       desc_ja: "大型ルアーを遠投してGTを狙う高難度の釣り方。強靭なタックルが必要で、経験者向け。最大4名まで同時にキャスティング可能。初めてGTに挑戦する方は事前にご相談ください。",
       desc_zh: "用大型路亚远投狙击GT的高难度钓法，需要强劲装备，适合有经验的钓手。最多4人同时Casting。初次挑战GT的客人请提前咨询。",
       desc_en: "Long casting with large lures to target GT. Requires heavy-duty tackle — experienced anglers only. Max 4 casters simultaneously. First time with GT? Please discuss with us beforehand."
-    },
-    {
-      id: "trolling",
-      name_ja: "トローリング",
-      name_zh: "拖钓",
-      name_en: "Trolling",
-      difficulty: 1,
-      icon: "⛵",
-      desc_ja: "船を走らせながらルアーや仕掛けを引いて魚を誘う釣り方。初心者でも楽しみやすく、マグロ、シイラ、サワラなどが対象。帰港中に行うことも多い。",
-      desc_zh: "行船途中拖拉假饵诱鱼，适合初学者，可钓金枪鱼、鬼头刀、沙梭等，归港途中也常进行。",
-      desc_en: "Trailing lures behind a moving boat. Beginner-friendly and versatile. Targets tuna, mahi-mahi and wahoo. Often done on the way back to port."
     },
     {
       id: "bait",

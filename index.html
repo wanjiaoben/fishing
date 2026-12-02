@@ -498,9 +498,9 @@ const PHOTOS = [
     method_ja: "ジギング",
     method_zh: "铁板钓",
     method_en: "Jigging",
-    caption_ja: "帰港中のトローリングでキハダマグロをゲット！夕日の中での一枚。",
-    caption_zh: "归港途中拖钓钓获黄鳍金枪鱼！夕阳下的完美一张。",
-    caption_en: "Yellowfin tuna on the troll heading back to port. Golden hour perfection.",
+    caption_ja: "夕日の中での一枚。",
+    caption_zh: "夕阳下的完美一张。",
+    caption_en: "Golden hour perfection.",
     tags: ["tuna", "yellowfin", "jigging", "sunset"],
     featured: true,
     showInGallery: true,
@@ -642,10 +642,10 @@ const PHOTOS = [
     method_ja: "ジギング",
     method_zh: "铁板钓",
     method_en: "Jigging",
-    caption_ja: "強風の中のジギング釣行。一日中潮動かず激渋の中、カンパチゲット！帰港中のトローリングではサワラとシイラもゲット。",
-    caption_zh: "强风中坚持铁板钓，潮流一整天不动，最终钓获红甘！归港拖钓还顺带钓到沙梭和鬼头刀。",
-    caption_en: "Jigging through strong winds. Tough tides all day — but kanpachi delivered. Bonus wahoo and mahi-mahi on the troll home.",
-    tags: ["kanpachi", "jigging", "wind", "trolling"],
+    caption_ja: "強風の中のジギング釣行。一日中潮動かず激渋の中、カンパチゲット！",
+    caption_zh: "强风中坚持铁板钓，潮流一整天不动，最终钓获红甘！",
+    caption_en: "Jigging through strong winds. Tough tides all day — but kanpachi delivered.",
+    tags: ["kanpachi", "jigging", "wind"],
     featured: false,
     showInGallery: true,
     showInLog: true,
@@ -710,19 +710,19 @@ const LOGS = [
     id: "log-2026-05-11",
     date: "2026-05-11",
     month: "2026-05",
-    title_ja: "強風ジギング＋帰港トローリング",
-    title_zh: "强风铁板钓 + 归港拖钓",
+    title_ja: "強風ジギング",
+    title_zh: "强风铁板钓",
     title_en: "Jigging Through Strong Winds",
-    body_ja: "強風の中のジギング釣行。一日中潮が動かず激渋な状況の中を走り回りました。それでもカンパチをゲット！帰港中のトローリングでは高速ルアーでサワラとシイラもゲット。悪条件でも諦めなければ結果が出る、そんな一日でした。",
-    body_zh: "强风铁板钓行程。一整天潮流不动，在艰难条件下四处跑动寻找鱼点。最终还是钓获红甘鲹！归港途中高速拖钓还顺带钓到沙梭和鬼头刀。恶劣条件下只要不放弃，就有收获。",
-    body_en: "Jigging through strong winds all day. The tides barely moved, so we covered a lot of water. Kept our heads down and landed kanpachi. On the way back, high-speed trolling produced wahoo and mahi-mahi. Never give up — that was the lesson today.",
+    body_ja: "強風の中のジギング釣行。一日中潮が動かず激渋な状況の中を走り回りました。それでもカンパチをゲット！悪条件でも諦めなければ結果が出る、そんな一日でした。",
+    body_zh: "强风铁板钓行程。一整天潮流不动，在艰难条件下四处跑动寻找鱼点。最终还是钓获红甘鲹！恶劣条件下只要不放弃，就有收获。",
+    body_en: "Jigging through strong winds all day. The tides barely moved, so we covered a lot of water. Kept our heads down and landed kanpachi. Never give up — that was the lesson today.",
     photos: ["2026-05-11-001.jpg"],
     fish_caught_ja: ["カンパチ", "サワラ", "シイラ"],
     fish_caught_zh: ["红甘鲹", "沙梭", "鬼头刀"],
     fish_caught_en: ["Greater Amberjack", "Wahoo", "Mahi-mahi"],
-    method_ja: "ジギング、トローリング",
-    method_zh: "铁板钓、拖钓",
-    method_en: "Jigging, Trolling",
+    method_ja: "ジギング",
+    method_zh: "铁板钓",
+    method_en: "Jigging",
     conditions_ja: "強風・潮なし",
     conditions_zh: "强风·潮流不动",
     conditions_en: "Strong wind, slack tide",
@@ -1037,12 +1037,12 @@ const GUIDE = {
       season_ja: "春〜夏",
       season_zh: "春夏",
       season_en: "Spring–Summer",
-      method_ja: ["ジギング", "トローリング"],
-      method_zh: ["铁板钓", "拖钓"],
-      method_en: ["Jigging", "Trolling"],
-      desc_ja: "沖縄近海を回遊するキハダマグロ。ジギングやトローリングで狙います。その速さと力強さは青物の中でも最高峰。",
-      desc_zh: "在冲绳近海洄游的黄鳍金枪鱼，铁板钓和拖钓均可狙击。速度与力量在青物中堪称巅峰。",
-      desc_en: "Yellowfin tuna patrol Okinawa's offshore waters. Jigging and trolling both produce. Speed and power — top tier among pelagics."
+      method_ja: ["ジギング"],
+      method_zh: ["铁板钓"],
+      method_en: ["Jigging"],
+      desc_ja: "沖縄近海を回遊するキハダマグロ。その速さと力強さは青物の中でも最高峰。",
+      desc_zh: "在冲绳近海洄游的黄鳍金枪鱼，速度与力量在青物中堪称巅峰。",
+      desc_en: "Yellowfin tuna patrol Okinawa's offshore waters. Speed and power — top tier among pelagics."
     },
     {
       id: "akajin",
@@ -1137,17 +1137,6 @@ const GUIDE = {
       desc_ja: "大型ルアーを遠投してGTを狙う高難度の釣り方。強靭なタックルが必要で、経験者向け。最大4名まで同時にキャスティング可能。初めてGTに挑戦する方は事前にご相談ください。",
       desc_zh: "用大型路亚远投狙击GT的高难度钓法，需要强劲装备，适合有经验的钓手。最多4人同时Casting。初次挑战GT的客人请提前咨询。",
       desc_en: "Long casting with large lures to target GT. Requires heavy-duty tackle — experienced anglers only. Max 4 casters simultaneously. First time with GT? Please discuss with us beforehand."
-    },
-    {
-      id: "trolling",
-      name_ja: "トローリング",
-      name_zh: "拖钓",
-      name_en: "Trolling",
-      difficulty: 1,
-      icon: "⛵",
-      desc_ja: "船を走らせながらルアーや仕掛けを引いて魚を誘う釣り方。初心者でも楽しみやすく、マグロ、シイラ、サワラなどが対象。帰港中に行うことも多い。",
-      desc_zh: "行船途中拖拉假饵诱鱼，适合初学者，可钓金枪鱼、鬼头刀、沙梭等，归港途中也常进行。",
-      desc_en: "Trailing lures behind a moving boat. Beginner-friendly and versatile. Targets tuna, mahi-mahi and wahoo. Often done on the way back to port."
     },
     {
       id: "bait",
@@ -1812,7 +1801,6 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
       "description": "Book private Okinawa fishing charters from Chatan: GT, tuna, amberjack, jigging and live bait trips with local captains.",
       "url": "https://fishing.nice.okinawa/",
       "email": "info@nice.okinawa",
-      "telephone": "+81 70-8952-3968",
       "image": "https://fishing.nice.okinawa/img/gallery/2026-04-03-001.jpg",
       "priceRange": "¥8,000–470,000",
       "areaServed": "Okinawa, Japan",
@@ -1854,7 +1842,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
       "@type": "Service",
       "@id": "https://fishing.nice.okinawa/#service-amberjack-live-bait",
       "name": "Amberjack Live Bait",
-      "description": "Trusted local captain's recommendation. Live bait fishing for Greater Amberjack (カンパチ). Hotel-to-port transfer available. Fresh catch can be prepared as sashimi on request. Rental equipment is ¥10,000 per person and not included in the charter fee.",
+      "description": "Trusted local captain's recommendation. Live bait fishing for Greater Amberjack (カンパチ). Hotel-to-port transfer available. If the catch and conditions allow, the captain may prepare some as sashimi on board — this is not guaranteed. Half-day: rental equipment is included in the charter fee. Full-day: rental equipment is ¥10,000 per person and not included in the charter fee.",
       "provider": { "@id": "https://fishing.nice.okinawa/#business" },
       "areaServed": "Chatan Hamagawa Port (West Coast)",
       "offers": { "@id": "https://fishing.nice.okinawa/#offer-amberjack-live-bait" }
@@ -1866,17 +1854,17 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
       "priceCurrency": "JPY",
       "priceSpecification": {
         "@type": "PriceSpecification",
-        "minPrice": 70000,
+        "minPrice": 80000,
         "maxPrice": 130000,
         "priceCurrency": "JPY",
-        "description": "Half-day charter: ¥70,000 per boat; full-day charter: ¥130,000 per boat. Rental equipment: ¥10,000 per person, not included in the charter fee."
+        "description": "Half-day charter: ¥80,000 per boat. Rental equipment is included in the charter fee. Full-day charter: ¥130,000 per boat. Rental equipment: ¥10,000 per person, not included in the charter fee."
       }
     },
     {
       "@type": "Service",
       "@id": "https://fishing.nice.okinawa/#service-tuna-multi-species",
       "name": "Tuna & Multi-Species",
-      "description": "Live bait for Yellowfin Tuna, Grouper, Amberjack and more. Price varies by fishing ground distance. Rental equipment is ¥10,000 per person and not included in the charter fee.",
+      "description": "Live bait for Yellowfin Tuna, Grouper, Amberjack and more. Price varies by fishing ground distance. Half-day: rental equipment is included in the charter fee. Full-day: rental equipment is ¥10,000 per person and not included in the charter fee.",
       "provider": { "@id": "https://fishing.nice.okinawa/#business" },
       "areaServed": "West or East Coast by arrangement",
       "offers": { "@id": "https://fishing.nice.okinawa/#offer-tuna-multi-species" }
@@ -1888,16 +1876,16 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
       "priceSpecification": {
         "@type": "PriceSpecification",
         "priceCurrency": "JPY",
-        "minPrice": 70000,
+        "minPrice": 80000,
         "maxPrice": 130000,
-        "description": "Half-day charter: ¥70,000 per boat; full-day charter: ¥130,000 per boat. Rental equipment: ¥10,000 per person, not included in the charter fee."
+        "description": "Half-day charter: ¥80,000 per boat. Rental equipment is included in the charter fee. Full-day charter: ¥130,000 per boat. Rental equipment: ¥10,000 per person, not included in the charter fee."
       }
     },
     {
       "@type": "Service",
       "@id": "https://fishing.nice.okinawa/#service-gt-fishing",
       "name": "GT Fishing (Giant Trevally)",
-      "description": "Max 4 casters simultaneously. Experienced anglers only — large lures and long-distance casting required. Please advise if first GT experience. Rental equipment is ¥10,000 per person and not included in the charter fee.",
+      "description": "Max 4 casters simultaneously. Experienced anglers only — large lures and long-distance casting required. Please advise if first GT experience. Half-day: rental equipment is included in the charter fee. Full-day: rental equipment is ¥10,000 per person and not included in the charter fee.",
       "provider": { "@id": "https://fishing.nice.okinawa/#business" },
       "areaServed": "West or East Coast by arrangement",
       "offers": { "@id": "https://fishing.nice.okinawa/#offer-gt-fishing" }
@@ -1909,9 +1897,9 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
       "priceSpecification": {
         "@type": "PriceSpecification",
         "priceCurrency": "JPY",
-        "minPrice": 70000,
+        "minPrice": 80000,
         "maxPrice": 130000,
-        "description": "Half-day charter: ¥70,000 per boat; full-day charter: ¥130,000 per boat. Rental equipment: ¥10,000 per person, not included in the charter fee."
+        "description": "Half-day charter: ¥80,000 per boat. Rental equipment is included in the charter fee. Full-day charter: ¥130,000 per boat. Rental equipment: ¥10,000 per person, not included in the charter fee."
       }
     },
     {
@@ -1939,7 +1927,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
       "@type": "Service",
       "@id": "https://fishing.nice.okinawa/#service-other-methods",
       "name": "Private Half-day + Snorkeling",
-      "description": "A private half-day fishing and snorkeling combination. Rental equipment is ¥10,000 per person and not included in the charter fee.",
+      "description": "A private half-day fishing and snorkeling combination. Rental equipment is included in the charter fee.",
       "provider": { "@id": "https://fishing.nice.okinawa/#business" },
       "areaServed": "West Coast, East Coast or by arrangement",
       "offers": { "@id": "https://fishing.nice.okinawa/#offer-other-methods" }
@@ -1951,9 +1939,9 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
       "priceSpecification": {
         "@type": "PriceSpecification",
         "priceCurrency": "JPY",
-        "minPrice": 70000,
+        "minPrice": 80000,
         "maxPrice": 130000,
-        "description": "Half-day charter: ¥70,000 per boat; full-day charter: ¥130,000 per boat. Rental equipment: ¥10,000 per person, not included in the charter fee."
+        "description": "Half-day charter: ¥80,000 per boat. Rental equipment is included in the charter fee. Full-day charter: ¥130,000 per boat. Rental equipment: ¥10,000 per person, not included in the charter fee."
       }
     },
     {
@@ -2064,7 +2052,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "en",
-            "text": "The captain decides whether to sail based on weather and sea conditions. We usually contact you again the evening before to confirm. Contact us early for a personal cancellation or date change; cancellation fees and refund arrangements follow the terms of the relevant plan confirmed when booking. Guest cancellations: no cancellation fee 15 days or more before the activity date; 50% 14–7 days before; 80% 6–2 days before; 100% for cancellation the day before, on the activity date, or a no-show. Weather-related sailing cancellations are handled separately and are not subject to guest cancellation fees."
+            "text": "The captain decides whether to sail based on weather and sea conditions. We usually contact you again the evening before to confirm. Contact us early for a personal cancellation or date change; cancellation fees and refund arrangements follow the terms of the relevant plan confirmed when booking. Guest cancellations: no cancellation fee 20 days or more before the activity date; 50% 19–7 days before; 80% 6–2 days before; 100% for cancellation the day before, on the activity date, or a no-show. Weather-related sailing cancellations are handled separately and are not subject to guest cancellation fees."
           }
         },
         {
@@ -2124,7 +2112,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "en",
-            "text": "Private charters are for your group only and can take up to 12 people. For 2–3 people, the charter price is the boat price split by your group; current private charter examples are ¥70,000 for a half-day or ¥130,000 for a full-day, depending on the selected package."
+            "text": "Private charters are for your group only. Group size depends on the fishing style: up to 4 guests for GT fishing, and 6–10 guests for other styles. We'll confirm the number when you book. For 2–3 people, the charter price is the boat price split by your group; current private charter examples are ¥80,000 for a half-day or ¥130,000 for a full-day, depending on the selected package."
           }
         },
         {
@@ -2144,7 +2132,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "en",
-            "text": "Free on request: a styrofoam cooler box with ice and basic utensils so you can take your catch home (yours to keep); depending on the day's catch, the captain may prepare fresh sashimi on board — free, just ask; and child life jackets and snorkel gear on combo trips. None of the above options carry an extra charge from us."
+            "text": "Free on request: a styrofoam cooler box with ice and basic utensils so you can take your catch home (yours to keep). If the catch and conditions allow, the captain may prepare some as sashimi on board — this is not guaranteed. Child life jackets and snorkel gear on combo trips. None of the above options carry an extra charge from us."
           }
         },
         {
@@ -2241,7 +2229,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "zh-Hans",
-            "text": "是否出航由船长根据天气和海况判断，我们通常会在前一晚再次联系确认。个人取消或改期请尽早联系；具体取消费用和退款安排，按预约时确认的对应方案条款执行。 个人取消：活动日 15 天前及更早取消不收取消费；活动日前 14–7 天 50%；6–2 天 80%；前一天、当天取消或未到场 100%。天气停航单独处理，不套用个人取消收费。"
+            "text": "是否出航由船长根据天气和海况判断，我们通常会在前一晚再次联系确认。个人取消或改期请尽早联系；具体取消费用和退款安排，按预约时确认的对应方案条款执行。 个人取消：活动日 20 天前及更早取消不收取消费；活动日前 19–7 天 50%；6–2 天 80%；前一天、当天取消或未到场 100%。天气停航单独处理，不套用个人取消收费。"
           }
         },
         {
@@ -2301,7 +2289,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "zh-Hans",
-            "text": "包船只接待你们一组，最多 12 人。2–3 人参加时，包船价按整船价格由同行人数分摊；现有私人包船示例为半日 ¥70,000 或全天 ¥130,000，具体取决于所选方案。"
+            "text": "包船只接待你们一组。人数看钓法：GT 最多 4 人，其他钓法 6–10 人，预约时我们会按钓法确认。2–3 人参加时，包船价按整船价格由同行人数分摊；现有私人包船示例为半日 ¥80,000 或全天 ¥130,000，具体取决于所选方案。"
           }
         },
         {
@@ -2321,7 +2309,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "zh-Hans",
-            "text": "可免费申请：带冰块和基本餐具的冰桶，方便您带走渔获；船上刺身（看渔获）；以及儿童救生衣和组合行程的浮潜装备。以上选项均不会向您收取额外费用。"
+            "text": "可免费申请：带冰块和基本餐具的冰桶，方便您带走渔获。条件合适时，船长可能会在船上把渔获做成刺身，不保证。儿童救生衣和组合行程的浮潜装备。以上选项均不会向您收取额外费用。"
           }
         },
         {
@@ -2418,7 +2406,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "zh-Hant",
-            "text": "是否出航由船長根據天氣和海況判斷，我們通常會在前一晚再次聯絡確認。個人取消或改期請儘早聯絡；具體取消費用和退款安排，按預約時確認的對應方案條款執行。 個人取消：活動日 15 天前及更早取消不收取消費；活動日前 14–7 天 50%；6–2 天 80%；前一天、當天取消或未到場 100%。天氣停航單獨處理，不套用個人取消收費。"
+            "text": "是否出航由船長根據天氣和海況判斷，我們通常會在前一晚再次聯絡確認。個人取消或改期請儘早聯絡；具體取消費用和退款安排，按預約時確認的對應方案條款執行。 個人取消：活動日 20 天前及更早取消不收取消費；活動日前 19–7 天 50%；6–2 天 80%；前一天、當天取消或未到場 100%。天氣停航單獨處理，不套用個人取消收費。"
           }
         },
         {
@@ -2478,7 +2466,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "zh-Hant",
-            "text": "包船只接待您們一組，最多 12 人。2–3 人參加時，包船價按整船價格由同行人數分攤；現有私人包船示例為半日 ¥70,000 或全天 ¥130,000，具體取決於所選方案。"
+            "text": "包船只接待您們一組。人數依釣法而定：GT 最多 4 人，其他釣法 6–10 人，預約時我們會依釣法確認。2–3 人參加時，包船價按整船價格由同行人數分攤；現有私人包船示例為半日 ¥80,000 或全天 ¥130,000，具體取決於所選方案。"
           }
         },
         {
@@ -2498,7 +2486,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "zh-Hant",
-            "text": "可免費申請：帶冰塊和基本餐具的冰桶，方便您帶走漁獲；船上刺身（視當日漁獲而定）；以及兒童救生衣和組合行程的浮潛裝備。以上選項均不會向您收取額外費用。"
+            "text": "可免費申請：帶冰塊和基本餐具的冰桶，方便您帶走漁獲。條件合適時，船長可能會在船上把漁獲做成刺身，不保證。兒童救生衣和組合行程的浮潛裝備。以上選項均不會向您收取額外費用。"
           }
         },
         {
@@ -2595,7 +2583,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "ja",
-            "text": "天候と海況に基づき船長が出航の可否を判断します。通常、前夜に改めてご連絡して確認します。お客様都合のキャンセルや日程変更は早めにご連絡ください。具体的なキャンセル料や返金は、予約時に確認した該当プランの規定に従います。 お客様都合のキャンセル：活動日の15日前以前はキャンセル料なし、14〜7日前は50%、6〜2日前は80%、前日・当日のキャンセルまたは無断不参加は100%です。天候による欠航は別途対応し、お客様都合のキャンセル料は適用しません。"
+            "text": "天候と海況に基づき船長が出航の可否を判断します。通常、前夜に改めてご連絡して確認します。お客様都合のキャンセルや日程変更は早めにご連絡ください。具体的なキャンセル料や返金は、予約時に確認した該当プランの規定に従います。 お客様都合のキャンセル：活動日の20日前以前はキャンセル料なし、19〜7日前は50%、6〜2日前は80%、前日・当日のキャンセルまたは無断不参加は100%です。天候による欠航は別途対応し、お客様都合のキャンセル料は適用しません。"
           }
         },
         {
@@ -2655,7 +2643,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "ja",
-            "text": "貸切チャーターはグループ専用で、最大12名まで参加できます。2〜3名の場合は船単位の料金を人数で割る形です。現在の貸切例は半日¥70,000、または終日¥130,000です。"
+            "text": "貸切チャーターはグループ専用です。定員は釣り方によって異なり、GTは最大4名、その他の釣りは6〜10名です。ご予約時に釣り方に合わせてご案内します。2〜3名の場合は船単位の料金を人数で割る形です。現在の貸切例は半日¥80,000、または終日¥130,000です。"
           }
         },
         {
@@ -2675,7 +2663,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "ja",
-            "text": "無料でご用意できます：発泡スチロールのクーラーボックス（氷・簡単な食器付き、お持ち帰り可）、船上での刺身（魚次第）、お子様用ライフジャケットとコンボ行程のシュノーケル用品。上記のオプションに追加料金はかかりません。"
+            "text": "無料でご用意できます：発泡スチロールのクーラーボックス（氷・簡単な食器付き、お持ち帰り可）、釣果や海況が合えば、船長が船上で刺身にすることがあります（お約束はできません）。お子様用ライフジャケットとコンボ行程のシュノーケル用品。上記のオプションに追加料金はかかりません。"
           }
         },
         {
@@ -2772,7 +2760,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "ko",
-            "text": "출항 여부는 날씨와 바다 상태에 따라 선장이 판단하며 보통 전날 밤 다시 연락하여 확인합니다. 개인 사정에 따른 취소나 날짜 변경은 일찍 연락해 주세요. 구체적인 취소 수수료와 환불은 예약 시 확인한 해당 상품 약관에 따릅니다. 고객 사정에 따른 취소: 활동일 15일 전 및 그 이전에는 취소 수수료 없음, 14–7일 전 50%, 6–2일 전 80%, 전날·당일 취소 또는 불참은 100%입니다. 날씨로 인한 결항은 별도로 처리하며 고객 취소 수수료를 적용하지 않습니다."
+            "text": "출항 여부는 날씨와 바다 상태에 따라 선장이 판단하며 보통 전날 밤 다시 연락하여 확인합니다. 개인 사정에 따른 취소나 날짜 변경은 일찍 연락해 주세요. 구체적인 취소 수수료와 환불은 예약 시 확인한 해당 상품 약관에 따릅니다. 고객 사정에 따른 취소: 활동일 20일 전 및 그 이전에는 취소 수수료 없음, 19–7일 전 50%, 6–2일 전 80%, 전날·당일 취소 또는 불참은 100%입니다. 날씨로 인한 결항은 별도로 처리하며 고객 취소 수수료를 적용하지 않습니다."
           }
         },
         {
@@ -2832,7 +2820,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "ko",
-            "text": "전세 차터는 귀하의 그룹만 이용하며 최대 12명까지 가능합니다. 2~3명은 선박 전체 요금을 그룹 인원으로 나누는 방식이며, 현재 전세 예시는 반일 ¥70,000 또는 종일 ¥130,000입니다."
+            "text": "전세 차터는 고객님 일행만 이용합니다. 인원은 낚시 방식에 따라 달라지며, GT 낚시는 최대 4명, 그 외 낚시는 6~10명입니다. 예약 시 낚시 방식에 맞춰 안내해 드립니다. 2~3명은 선박 전체 요금을 그룹 인원으로 나누는 방식이며, 현재 전세 예시는 반일 ¥80,000 또는 종일 ¥130,000입니다."
           }
         },
         {
@@ -2852,7 +2840,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "ko",
-            "text": "무료 요청 가능: 얼음과 기본 식기가 있는 쿨러 박스, 선상 사시미(어획에 따라 가능), 어린이 구명조끼와 콤보 일정의 스노클 장비입니다. 위 옵션에는 추가 요금이 없습니다."
+            "text": "무료 요청 가능: 얼음과 기본 식기가 있는 쿨러 박스, 조과와 바다 상황이 맞으면 선장이 배 위에서 회를 떠 드릴 수도 있습니다. 다만 보장되는 서비스는 아닙니다. 어린이 구명조끼와 콤보 일정의 스노클 장비입니다. 위 옵션에는 추가 요금이 없습니다."
           }
         },
         {
@@ -2949,7 +2937,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "th",
-            "text": "กัปตันตัดสินใจออกเรือตามสภาพอากาศและทะเล โดยปกติเราจะติดต่ออีกครั้งในคืนก่อนกิจกรรมเพื่อยืนยัน หากต้องการยกเลิกหรือเปลี่ยนวันด้วยเหตุส่วนตัว กรุณาติดต่อโดยเร็ว ค่าธรรมเนียมยกเลิกและการคืนเงินให้เป็นไปตามข้อกำหนดของแผนที่ยืนยันเมื่อจอง การยกเลิกโดยผู้เข้าร่วม: ยกเลิกก่อนวันกิจกรรม 15 วันขึ้นไปไม่มีค่าธรรมเนียม; ก่อน 14–7 วัน 50%; ก่อน 6–2 วัน 80%; ยกเลิกหนึ่งวันก่อน วันกิจกรรม หรือไม่มาตามนัด 100% การงดออกเรือเนื่องจากสภาพอากาศจะจัดการแยกต่างหาก และไม่ใช้ค่าธรรมเนียมการยกเลิกโดยผู้เข้าร่วม"
+            "text": "กัปตันตัดสินใจออกเรือตามสภาพอากาศและทะเล โดยปกติเราจะติดต่ออีกครั้งในคืนก่อนกิจกรรมเพื่อยืนยัน หากต้องการยกเลิกหรือเปลี่ยนวันด้วยเหตุส่วนตัว กรุณาติดต่อโดยเร็ว ค่าธรรมเนียมยกเลิกและการคืนเงินให้เป็นไปตามข้อกำหนดของแผนที่ยืนยันเมื่อจอง การยกเลิกโดยผู้เข้าร่วม: ยกเลิกก่อนวันกิจกรรม 20 วันขึ้นไปไม่มีค่าธรรมเนียม; ก่อน 19–7 วัน 50%; ก่อน 6–2 วัน 80%; ยกเลิกหนึ่งวันก่อน วันกิจกรรม หรือไม่มาตามนัด 100% การงดออกเรือเนื่องจากสภาพอากาศจะจัดการแยกต่างหาก และไม่ใช้ค่าธรรมเนียมการยกเลิกโดยผู้เข้าร่วม"
           }
         },
         {
@@ -3009,7 +2997,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "th",
-            "text": "เรือเช่าเหมาลำเป็นของกลุ่มคุณเท่านั้น รองรับได้สูงสุด 12 คน สำหรับ 2–3 คน ค่าเช่าเหมาลำเป็นราคารวมทั้งลำแล้วแบ่งกันในกลุ่ม ตัวอย่างปัจจุบันคือครึ่งวัน ¥70,000 หรือเต็มวัน ¥130,000 ขึ้นอยู่กับแพ็กเกจที่เลือก"
+            "text": "เรือเช่าเหมาลำใช้เฉพาะกลุ่มของคุณเท่านั้น จำนวนคนขึ้นอยู่กับรูปแบบการตกปลา: ตกปลา GT ได้สูงสุด 4 คน ส่วนรูปแบบอื่น 6–10 คน เราจะยืนยันจำนวนตอนจอง สำหรับ 2–3 คน ค่าเช่าเหมาลำเป็นราคารวมทั้งลำแล้วแบ่งกันในกลุ่ม ตัวอย่างปัจจุบันคือครึ่งวัน ¥80,000 หรือเต็มวัน ¥130,000 ขึ้นอยู่กับแพ็กเกจที่เลือก"
           }
         },
         {
@@ -3029,7 +3017,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "th",
-            "text": "ขอฟรีได้: กล่องเก็บความเย็นพร้อมน้ำแข็งและอุปกรณ์พื้นฐานเพื่อนำปลาที่จับได้กลับ ซาชิมิบนเรือ (ขึ้นอยู่กับปลาที่จับได้) และเสื้อชูชีพเด็กกับอุปกรณ์ดำน้ำตื้นสำหรับทริปคอมโบ ตัวเลือกข้างต้นไม่มีค่าใช้จ่ายเพิ่มเติมจากเรา"
+            "text": "ขอฟรีได้: กล่องเก็บความเย็นพร้อมน้ำแข็งและอุปกรณ์พื้นฐานเพื่อนำปลาที่จับได้กลับ หากปลาที่ตกได้และสภาพทะเลเหมาะสม กัปตันอาจทำซาชิมิให้บนเรือ แต่ไม่รับประกัน และเสื้อชูชีพเด็กกับอุปกรณ์ดำน้ำตื้นสำหรับทริปคอมโบ ตัวเลือกข้างต้นไม่มีค่าใช้จ่ายเพิ่มเติมจากเรา"
           }
         },
         {
@@ -3297,7 +3285,7 @@ refresh();setInterval(refresh,30000);document.addEventListener('visibilitychange
           <li><a href="#plans">Tuna & Multi-Species</a></li>
           <li><a href="#plans">GT Fishing</a></li>
           <li><a href="#plans">Expedition</a></li>
-          <li><a href="#plans">Jigging / Trolling</a></li>
+          <li><a href="#plans">Jigging</a></li>
         </ul>
       </div>
       <div>
@@ -3475,15 +3463,15 @@ const SERVICE_B_PLANS = [
     num:'01', featured:true,
     name:{ en:'Amberjack Live Bait', zh:'活饵钓红甘鲹', ja:'カンパチ泳がせ釣り', ko:'방어 살미끼 낚시', th:'ตกปลาแอมเบอร์แจ็คด้วยเหยื่อสด' },
     desc:{
-      en: "Trusted local captain's recommendation. Live bait fishing for Greater Amberjack (カンパチ). Hotel-to-port transfer available. Fresh catch can be prepared as sashimi on request.",
-      zh: '船长首推方案。活饵钓大型红甘鲹（カンパチ）。可提供酒店至码头接送。成功钓获后可协助处理刺身（提供酱油、芥末、筷子）。',
-      ja: '船長一推しプラン。活餌でカンパチを狙う本格釣行。港までの送迎あり。釣れた場合は刺身処理も可能（醤油・わさび・箸付き）。',
-      ko: '선장 최강 추천 플랜. 살미끼로 대형 방어(カンパチ) 낚시. 호텔~항구 픽업 가능. 잡은 물고기를 회로 손질 가능(간장·와사비·젓가락 제공).',
-      th: 'คำแนะนำยอดนิยมของกัปตัน ตกปลาแอมเบอร์แจ็คขนาดใหญ่ด้วยเหยื่อสด รับส่งโรงแรม-ท่าเรือ ปลาที่จับได้สามารถทำซาชิมิได้ตามต้องการ'
+      en: "Trusted local captain's recommendation. Live bait fishing for Greater Amberjack (カンパチ). Hotel-to-port transfer available. If the catch and conditions allow, the captain may prepare some as sashimi on board — this is not guaranteed.",
+      zh: '船长首推方案。活饵钓大型红甘鲹（カンパチ）。可提供酒店至码头接送。条件合适时，船长可能会在船上把渔获做成刺身，不保证。',
+      ja: '船長一推しプラン。活餌でカンパチを狙う本格釣行。港までの送迎あり。釣果や海況が合えば、船長が船上で刺身にすることがあります（お約束はできません）。',
+      ko: '선장 최강 추천 플랜. 살미끼로 대형 방어(カンパチ) 낚시. 호텔~항구 픽업 가능. 조과와 바다 상황이 맞으면 선장이 배 위에서 회를 떠 드릴 수도 있습니다. 다만 보장되는 서비스는 아닙니다.',
+      th: 'คำแนะนำยอดนิยมของกัปตัน ตกปลาแอมเบอร์แจ็คขนาดใหญ่ด้วยเหยื่อสด รับส่งโรงแรม-ท่าเรือ หากปลาที่ตกได้และสภาพทะเลเหมาะสม กัปตันอาจทำซาชิมิให้บนเรือ แต่ไม่รับประกัน'
     },
     port:{ en:'Chatan Hamagawa Port (West Coast)', zh:'北谷滨川渔港（西海岸）', ja:'北谷浜川漁港（西海岸）', ko:'차탄 하마가와 항구 (서해안)', th:'ท่าเรือ Chatan Hamagawa (ชายฝั่งตะวันตก)' },
-    price:{ en:'Half-day charter: ¥70,000 per boat<br>Full-day charter: ¥130,000 per boat', zh:'半日包船：每艘 ¥70,000<br>一日包船：每艘 ¥130,000', 'zh-TW':'半日包船：每艘 ¥70,000<br>一日包船：每艘 ¥130,000', ja:'半日チャーター：1隻 ¥70,000<br>一日チャーター：1隻 ¥130,000', ko:'반일 전세: 1척 ¥70,000<br>종일 전세: 1척 ¥130,000', th:'เหมาลำครึ่งวัน: ลำละ ¥70,000<br>เหมาลำเต็มวัน: ลำละ ¥130,000' },
-    price_note:{ en:'Rental equipment: ¥10,000 per person (not included in the charter fee)<br>Final quote depends on the plan, date and group size — please contact us for a quote.', zh:'租赁装备：每人 ¥10,000（不含在包船费用内）<br>最终报价按行程、日期与人数确定，欢迎咨询。', 'zh-TW':'租借裝備：每人 ¥10,000（不含在包船費用內）<br>最終報價依行程、日期與人數決定，歡迎洽詢。', ja:'レンタル装備：お一人様 ¥10,000（チャーター料金に含まれません）<br>最終料金はプラン・日程・人数により決定します。お気軽にお問い合わせください。', ko:'장비 렌탈: 1인 ¥10,000 (전세 요금에 포함되지 않습니다)<br>최종 요금은 플랜·날짜·인원에 따라 결정됩니다. 편하게 문의해 주세요.', th:'ค่าเช่าอุปกรณ์: ท่านละ ¥10,000 (ไม่รวมอยู่ในค่าเหมาลำ)<br>ราคาสุดท้ายขึ้นอยู่กับแผนการเดินทาง วันที่ และจำนวนผู้ร่วมทริป กรุณาติดต่อสอบถาม' },
+    price:{ en:'Half-day charter: ¥80,000 per boat<br>Full-day charter: ¥130,000 per boat', zh:'半日包船：每艘 ¥80,000<br>一日包船：每艘 ¥130,000', 'zh-TW':'半日包船：每艘 ¥80,000<br>一日包船：每艘 ¥130,000', ja:'半日チャーター：1隻 ¥80,000<br>一日チャーター：1隻 ¥130,000', ko:'반일 전세: 1척 ¥80,000<br>종일 전세: 1척 ¥130,000', th:'เหมาลำครึ่งวัน: ลำละ ¥80,000<br>เหมาลำเต็มวัน: ลำละ ¥130,000' },
+    price_note:{ en:'Half-day: Rental equipment is included in the charter fee.<br>Full-day: Rental equipment: ¥10,000 per person (not included in the charter fee)<br>Final quote depends on the plan, date and group size — please contact us for a quote.', zh:'半日: 租赁装备已包含在包船费用内。<br>一日: 租赁装备：每人 ¥10,000（不含在包船费用内）<br>最终报价按行程、日期与人数确定，欢迎咨询。', 'zh-TW':'半日: 租借裝備已包含在包船費用內。<br>一日: 租借裝備：每人 ¥10,000（不含在包船費用內）<br>最終報價依行程、日期與人數決定，歡迎洽詢。', ja:'半日: レンタル装備はチャーター料金に含まれます。<br>一日: レンタル装備：お一人様 ¥10,000（チャーター料金に含まれません）<br>最終料金はプラン・日程・人数により決定します。お気軽にお問い合わせください。', ko:'반일: 장비 렌탈은 전세 요금에 포함되어 있습니다.<br>종일: 장비 렌탈: 1인 ¥10,000 (전세 요금에 포함되지 않습니다)<br>최종 요금은 플랜·날짜·인원에 따라 결정됩니다. 편하게 문의해 주세요.', th:'ครึ่งวัน: ค่าเช่าอุปกรณ์รวมอยู่ในค่าเหมาลำแล้ว<br>เต็มวัน: ค่าเช่าอุปกรณ์: ท่านละ ¥10,000 (ไม่รวมอยู่ในค่าเหมาลำ)<br>ราคาสุดท้ายขึ้นอยู่กับแผนการเดินทาง วันที่ และจำนวนผู้ร่วมทริป กรุณาติดต่อสอบถาม' },
     rows:[
       { label:{ en:'Meeting time', zh:'集合时间', ja:'集合時間', ko:'집합 시간', th:'เวลานัดพบ' }, val:'06:00' },
       { label:{ en:'Return', zh:'回港', ja:'帰港', ko:'귀항', th:'กลับ' }, val:{ en:'~18:00', zh:'约18:00', ja:'18:00頃', ko:'약 18:00', th:'ประมาณ 18:00' } },
@@ -3496,8 +3484,8 @@ const SERVICE_B_PLANS = [
     name:{ en:'Tuna & Multi-Species', zh:'金枪鱼·多鱼种', ja:'マグロ・マルチターゲット', ko:'참치 & 다종 낚시', th:'ทูน่าและหลายสายพันธุ์' },
     desc:{ en:'Live bait for Yellowfin Tuna, Grouper, Amberjack and more. Price varies by fishing ground distance.', zh:'活饵钓黄鳍金枪鱼、石斑、红甘等多鱼种，价格因钓点距离而异。', ja:'泳がせでマグロ・ハタ・カンパチなどをマルチターゲット。ポイント距離により料金変動。', ko:'살미끼로 황다랑어, 그루퍼, 방어 등 다양한 어종. 낚시터 거리에 따라 가격 변동.', th:'เหยื่อสดสำหรับทูน่าครีบเหลือง ปลากะรัง ปลาแอมเบอร์แจ็ค และอื่นๆ ราคาขึ้นอยู่กับระยะทางแหล่งตกปลา' },
     port:{ en:'West or East Coast by arrangement', zh:'西海岸或东海岸，按需安排', ja:'西海岸・東海岸、要相談', ko:'서해안 또는 동해안 협의', th:'ชายฝั่งตะวันตกหรือตะวันออกตามการจัดเตรียม' },
-    price:{ en:'Half-day charter: ¥70,000 per boat<br>Full-day charter: ¥130,000 per boat', zh:'半日包船：每艘 ¥70,000<br>一日包船：每艘 ¥130,000', 'zh-TW':'半日包船：每艘 ¥70,000<br>一日包船：每艘 ¥130,000', ja:'半日チャーター：1隻 ¥70,000<br>一日チャーター：1隻 ¥130,000', ko:'반일 전세: 1척 ¥70,000<br>종일 전세: 1척 ¥130,000', th:'เหมาลำครึ่งวัน: ลำละ ¥70,000<br>เหมาลำเต็มวัน: ลำละ ¥130,000' },
-    price_note:{ en:'Rental equipment: ¥10,000 per person (not included in the charter fee)<br>Final quote depends on the plan, date and group size — please contact us for a quote.', zh:'租赁装备：每人 ¥10,000（不含在包船费用内）<br>最终报价按行程、日期与人数确定，欢迎咨询。', 'zh-TW':'租借裝備：每人 ¥10,000（不含在包船費用內）<br>最終報價依行程、日期與人數決定，歡迎洽詢。', ja:'レンタル装備：お一人様 ¥10,000（チャーター料金に含まれません）<br>最終料金はプラン・日程・人数により決定します。お気軽にお問い合わせください。', ko:'장비 렌탈: 1인 ¥10,000 (전세 요금에 포함되지 않습니다)<br>최종 요금은 플랜·날짜·인원에 따라 결정됩니다. 편하게 문의해 주세요.', th:'ค่าเช่าอุปกรณ์: ท่านละ ¥10,000 (ไม่รวมอยู่ในค่าเหมาลำ)<br>ราคาสุดท้ายขึ้นอยู่กับแผนการเดินทาง วันที่ และจำนวนผู้ร่วมทริป กรุณาติดต่อสอบถาม' },
+    price:{ en:'Half-day charter: ¥80,000 per boat<br>Full-day charter: ¥130,000 per boat', zh:'半日包船：每艘 ¥80,000<br>一日包船：每艘 ¥130,000', 'zh-TW':'半日包船：每艘 ¥80,000<br>一日包船：每艘 ¥130,000', ja:'半日チャーター：1隻 ¥80,000<br>一日チャーター：1隻 ¥130,000', ko:'반일 전세: 1척 ¥80,000<br>종일 전세: 1척 ¥130,000', th:'เหมาลำครึ่งวัน: ลำละ ¥80,000<br>เหมาลำเต็มวัน: ลำละ ¥130,000' },
+    price_note:{ en:'Half-day: Rental equipment is included in the charter fee.<br>Full-day: Rental equipment: ¥10,000 per person (not included in the charter fee)<br>Final quote depends on the plan, date and group size — please contact us for a quote.', zh:'半日: 租赁装备已包含在包船费用内。<br>一日: 租赁装备：每人 ¥10,000（不含在包船费用内）<br>最终报价按行程、日期与人数确定，欢迎咨询。', 'zh-TW':'半日: 租借裝備已包含在包船費用內。<br>一日: 租借裝備：每人 ¥10,000（不含在包船費用內）<br>最終報價依行程、日期與人數決定，歡迎洽詢。', ja:'半日: レンタル装備はチャーター料金に含まれます。<br>一日: レンタル装備：お一人様 ¥10,000（チャーター料金に含まれません）<br>最終料金はプラン・日程・人数により決定します。お気軽にお問い合わせください。', ko:'반일: 장비 렌탈은 전세 요금에 포함되어 있습니다.<br>종일: 장비 렌탈: 1인 ¥10,000 (전세 요금에 포함되지 않습니다)<br>최종 요금은 플랜·날짜·인원에 따라 결정됩니다. 편하게 문의해 주세요.', th:'ครึ่งวัน: ค่าเช่าอุปกรณ์รวมอยู่ในค่าเหมาลำแล้ว<br>เต็มวัน: ค่าเช่าอุปกรณ์: ท่านละ ¥10,000 (ไม่รวมอยู่ในค่าเหมาลำ)<br>ราคาสุดท้ายขึ้นอยู่กับแผนการเดินทาง วันที่ และจำนวนผู้ร่วมทริป กรุณาติดต่อสอบถาม' },
     rows:[
       { label:{ en:'Standard', zh:'标准', ja:'通常', ko:'기본', th:'มาตรฐาน' }, val:'06:00 〜 18:00' },
       { label:{ en:'Far ground', zh:'远距离钓点', ja:'遠征ポイント', ko:'원거리 낚시터', th:'แหล่งตกปลาไกล' }, val:'04:00 〜 20:00' },
@@ -3509,8 +3497,8 @@ const SERVICE_B_PLANS = [
     name:{ en:'GT Fishing (Giant Trevally)', zh:'GT钓鱼（旅鲹）', ja:'GTフィッシング', ko:'GT 낚시 (자이언트 트레발리)', th:'ตกปลา GT (Giant Trevally)' },
     desc:{ en:'Max 4 casters simultaneously. Experienced anglers only — large lures and long-distance casting required. Please advise if first GT experience.', zh:'最多4人同时Casting，仅限有经验钓手。需使用大型路亚远距离抛投，请告知是否为初次GT体验。', ja:'同時キャスティング最大4名。上級者向け——大型ルアーの遠投が必要。GT初挑戦の方はお知らせください。', ko:'최대 4명 동시 캐스팅. 경험 있는 낚시꾼만 — 대형 루어 원거리 캐스팅 필요. 첫 GT 경험이라면 미리 알려주세요.', th:'นักตกปลาสูงสุด 4 คนพร้อมกัน สำหรับนักตกปลาที่มีประสบการณ์เท่านั้น ต้องใช้เหยื่อขนาดใหญ่และการโยนระยะไกล' },
     port:{ en:'West or East Coast by arrangement', zh:'西海岸或东海岸，按需安排', ja:'西海岸・東海岸、要相談', ko:'서해안 또는 동해안 협의', th:'ชายฝั่งตะวันตกหรือตะวันออกตามการจัดเตรียม' },
-    price:{ en:'Half-day charter: ¥70,000 per boat<br>Full-day charter: ¥130,000 per boat', zh:'半日包船：每艘 ¥70,000<br>一日包船：每艘 ¥130,000', 'zh-TW':'半日包船：每艘 ¥70,000<br>一日包船：每艘 ¥130,000', ja:'半日チャーター：1隻 ¥70,000<br>一日チャーター：1隻 ¥130,000', ko:'반일 전세: 1척 ¥70,000<br>종일 전세: 1척 ¥130,000', th:'เหมาลำครึ่งวัน: ลำละ ¥70,000<br>เหมาลำเต็มวัน: ลำละ ¥130,000' },
-    price_note:{ en:'Rental equipment: ¥10,000 per person (not included in the charter fee)<br>Final quote depends on the plan, date and group size — please contact us for a quote.', zh:'租赁装备：每人 ¥10,000（不含在包船费用内）<br>最终报价按行程、日期与人数确定，欢迎咨询。', 'zh-TW':'租借裝備：每人 ¥10,000（不含在包船費用內）<br>最終報價依行程、日期與人數決定，歡迎洽詢。', ja:'レンタル装備：お一人様 ¥10,000（チャーター料金に含まれません）<br>最終料金はプラン・日程・人数により決定します。お気軽にお問い合わせください。', ko:'장비 렌탈: 1인 ¥10,000 (전세 요금에 포함되지 않습니다)<br>최종 요금은 플랜·날짜·인원에 따라 결정됩니다. 편하게 문의해 주세요.', th:'ค่าเช่าอุปกรณ์: ท่านละ ¥10,000 (ไม่รวมอยู่ในค่าเหมาลำ)<br>ราคาสุดท้ายขึ้นอยู่กับแผนการเดินทาง วันที่ และจำนวนผู้ร่วมทริป กรุณาติดต่อสอบถาม' },
+    price:{ en:'Half-day charter: ¥80,000 per boat<br>Full-day charter: ¥130,000 per boat', zh:'半日包船：每艘 ¥80,000<br>一日包船：每艘 ¥130,000', 'zh-TW':'半日包船：每艘 ¥80,000<br>一日包船：每艘 ¥130,000', ja:'半日チャーター：1隻 ¥80,000<br>一日チャーター：1隻 ¥130,000', ko:'반일 전세: 1척 ¥80,000<br>종일 전세: 1척 ¥130,000', th:'เหมาลำครึ่งวัน: ลำละ ¥80,000<br>เหมาลำเต็มวัน: ลำละ ¥130,000' },
+    price_note:{ en:'Half-day: Rental equipment is included in the charter fee.<br>Full-day: Rental equipment: ¥10,000 per person (not included in the charter fee)<br>Final quote depends on the plan, date and group size — please contact us for a quote.', zh:'半日: 租赁装备已包含在包船费用内。<br>一日: 租赁装备：每人 ¥10,000（不含在包船费用内）<br>最终报价按行程、日期与人数确定，欢迎咨询。', 'zh-TW':'半日: 租借裝備已包含在包船費用內。<br>一日: 租借裝備：每人 ¥10,000（不含在包船費用內）<br>最終報價依行程、日期與人數決定，歡迎洽詢。', ja:'半日: レンタル装備はチャーター料金に含まれます。<br>一日: レンタル装備：お一人様 ¥10,000（チャーター料金に含まれません）<br>最終料金はプラン・日程・人数により決定します。お気軽にお問い合わせください。', ko:'반일: 장비 렌탈은 전세 요금에 포함되어 있습니다.<br>종일: 장비 렌탈: 1인 ¥10,000 (전세 요금에 포함되지 않습니다)<br>최종 요금은 플랜·날짜·인원에 따라 결정됩니다. 편하게 문의해 주세요.', th:'ครึ่งวัน: ค่าเช่าอุปกรณ์รวมอยู่ในค่าเหมาลำแล้ว<br>เต็มวัน: ค่าเช่าอุปกรณ์: ท่านละ ¥10,000 (ไม่รวมอยู่ในค่าเหมาลำ)<br>ราคาสุดท้ายขึ้นอยู่กับแผนการเดินทาง วันที่ และจำนวนผู้ร่วมทริป กรุณาติดต่อสอบถาม' },
     rows:[
       { label:{ en:'Max casters', zh:'最多Casting人数', ja:'同時キャスティング', ko:'최대 캐스터', th:'นักตกปลาสูงสุด' }, val:{ en:'4 persons', zh:'4人', ja:'最大4名', ko:'4명', th:'4 คน' } },
       { label:{ en:'Package', zh:'套餐', ja:'パッケージ', ko:'패키지', th:'แพ็กเกจ' }, val:{ en:'All-inclusive', zh:'全包', ja:'オールインクルーシブ', ko:'올인클루시브', th:'รวมทุกอย่าง' } },
@@ -3536,8 +3524,8 @@ const SERVICE_B_PLANS = [
     name:{ en:'Private Half-day + Snorkeling', zh:'私人半日钓鱼+浮潜', ja:'プライベート半日釣り＋シュノーケリング', ko:'프라이빗 반일 낚시 + 스노클링', th:'ตกปลาส่วนตัวครึ่งวัน + ดำน้ำตื้น' },
     desc:{ en:'A private half-day fishing and snorkeling combination. Contact us to confirm availability.', zh:'私人半日钓鱼与浮潜组合，请联系我们确认安排。', ja:'プライベート半日釣りとシュノーケリングの組み合わせ。空き状況はお問い合わせください。', ko:'프라이빗 반일 낚시와 스노클링 조합. 가능 여부를 문의해 주세요.', th:'แพ็กเกจตกปลาส่วนตัวครึ่งวันและดำน้ำตื้น ติดต่อเราเพื่อยืนยัน' },
     port:{ en:'West Coast, East Coast or by arrangement', zh:'西海岸、东海岸或按需安排', ja:'西海岸・東海岸・要相談', ko:'서해안, 동해안 또는 협의', th:'ชายฝั่งตะวันตก ตะวันออก หรือตามการจัดเตรียม' },
-    price:{ en:'Half-day charter: ¥70,000 per boat<br>Full-day charter: ¥130,000 per boat', zh:'半日包船：每艘 ¥70,000<br>一日包船：每艘 ¥130,000', 'zh-TW':'半日包船：每艘 ¥70,000<br>一日包船：每艘 ¥130,000', ja:'半日チャーター：1隻 ¥70,000<br>一日チャーター：1隻 ¥130,000', ko:'반일 전세: 1척 ¥70,000<br>종일 전세: 1척 ¥130,000', th:'เหมาลำครึ่งวัน: ลำละ ¥70,000<br>เหมาลำเต็มวัน: ลำละ ¥130,000' },
-    price_note:{ en:'Rental equipment: ¥10,000 per person (not included in the charter fee)<br>Final quote depends on the plan, date and group size — please contact us for a quote.', zh:'租赁装备：每人 ¥10,000（不含在包船费用内）<br>最终报价按行程、日期与人数确定，欢迎咨询。', 'zh-TW':'租借裝備：每人 ¥10,000（不含在包船費用內）<br>最終報價依行程、日期與人數決定，歡迎洽詢。', ja:'レンタル装備：お一人様 ¥10,000（チャーター料金に含まれません）<br>最終料金はプラン・日程・人数により決定します。お気軽にお問い合わせください。', ko:'장비 렌탈: 1인 ¥10,000 (전세 요금에 포함되지 않습니다)<br>최종 요금은 플랜·날짜·인원에 따라 결정됩니다. 편하게 문의해 주세요.', th:'ค่าเช่าอุปกรณ์: ท่านละ ¥10,000 (ไม่รวมอยู่ในค่าเหมาลำ)<br>ราคาสุดท้ายขึ้นอยู่กับแผนการเดินทาง วันที่ และจำนวนผู้ร่วมทริป กรุณาติดต่อสอบถาม' },
+    price:{ en:'Half-day charter: ¥80,000 per boat<br>Full-day charter: ¥130,000 per boat', zh:'半日包船：每艘 ¥80,000<br>一日包船：每艘 ¥130,000', 'zh-TW':'半日包船：每艘 ¥80,000<br>一日包船：每艘 ¥130,000', ja:'半日チャーター：1隻 ¥80,000<br>一日チャーター：1隻 ¥130,000', ko:'반일 전세: 1척 ¥80,000<br>종일 전세: 1척 ¥130,000', th:'เหมาลำครึ่งวัน: ลำละ ¥80,000<br>เหมาลำเต็มวัน: ลำละ ¥130,000' },
+    price_note:{ en:'Half-day: Rental equipment is included in the charter fee.<br>Full-day: Rental equipment: ¥10,000 per person (not included in the charter fee)<br>Final quote depends on the plan, date and group size — please contact us for a quote.', zh:'半日: 租赁装备已包含在包船费用内。<br>一日: 租赁装备：每人 ¥10,000（不含在包船费用内）<br>最终报价按行程、日期与人数确定，欢迎咨询。', 'zh-TW':'半日: 租借裝備已包含在包船費用內。<br>一日: 租借裝備：每人 ¥10,000（不含在包船費用內）<br>最終報價依行程、日期與人數決定，歡迎洽詢。', ja:'半日: レンタル装備はチャーター料金に含まれます。<br>一日: レンタル装備：お一人様 ¥10,000（チャーター料金に含まれません）<br>最終料金はプラン・日程・人数により決定します。お気軽にお問い合わせください。', ko:'반일: 장비 렌탈은 전세 요금에 포함되어 있습니다.<br>종일: 장비 렌탈: 1인 ¥10,000 (전세 요금에 포함되지 않습니다)<br>최종 요금은 플랜·날짜·인원에 따라 결정됩니다. 편하게 문의해 주세요.', th:'ครึ่งวัน: ค่าเช่าอุปกรณ์รวมอยู่ในค่าเหมาลำแล้ว<br>เต็มวัน: ค่าเช่าอุปกรณ์: ท่านละ ¥10,000 (ไม่รวมอยู่ในค่าเหมาลำ)<br>ราคาสุดท้ายขึ้นอยู่กับแผนการเดินทาง วันที่ และจำนวนผู้ร่วมทริป กรุณาติดต่อสอบถาม' },
     rows:[
       { label:{ en:'Package', zh:'套餐', ja:'パッケージ', ko:'패키지', th:'แพ็กเกจ' }, val:{ en:'Fishing + snorkeling, all-inclusive', zh:'钓鱼+浮潜，全包', ja:'釣り＋シュノーケリング、オールインクルーシブ', ko:'낚시 + 스노클링, 올인클루시브', th:'ตกปลา + ดำน้ำตื้น รวมทุกอย่าง' } },
     ],
@@ -3573,7 +3561,7 @@ const SERVICE_B_INFO = {
   tag:      { en:'Service B', zh:'服务B', ja:'サービスB', ko:'서비스 B', th:'บริการ B' },
   badge:    { en:'Private Charter · Your Group Only', zh:'完全包船 · 专属你的团队', 'zh-TW':'完全包船 · 專屬您的團隊', ja:'完全貸切 · グループ専用', ko:'단독 차터 · 귀하의 그룹만', th:'เช่าเหมาลำส่วนตัว · เฉพาะกลุ่มของคุณ' },
   title:    { en:'Private Charter Fishing', zh:'包船钓鱼（初学者·专业均可）', 'zh-TW':'包船釣魚（初學者·專業均可）', ja:'貸切チャーター釣り（初心者・プロ問わず）', ko:'전세 차터 낚시 (초보자~전문가)', th:'ตกปลาเช่าเหมาลำส่วนตัว (ผู้เริ่มต้น~มืออาชีพ)' },
-  captain:  { en:'30+ years experience · Max 12 persons · Communicates via translation app', zh:'船长30年+经验 · 最多12人 · 日语沟通，借助翻译App', 'zh-TW':'船長30年+經驗 · 最多12人 · 日語溝通，借助翻譯App', ja:'船長経験30年以上 · 最大12名 · 翻訳アプリ使用でコミュニケーション', ko:'30년 이상 경험 · 최대 12명 · 번역 앱으로 소통', th:'ประสบการณ์ 30+ ปี · สูงสุด 12 คน · สื่อสารผ่านแอปแปลภาษา' },
+  captain:  { en:'30+ years experience · 4 guests (GT) / 6–10 guests (other styles) · Communicates via translation app', zh:'船长30年+经验 · 最多12人 · 日语沟通，借助翻译App', 'zh-TW':'船長30年+經驗 · 最多12人 · 日語溝通，借助翻譯App', ja:'船長経験30年以上 · 最大12名 · 翻訳アプリ使用でコミュニケーション', ko:'30년 이상 경험 · 최대 12명 · 번역 앱으로 소통', th:'ประสบการณ์ 30+ ปี · สูงสุด 12 คน · สื่อสารผ่านแอปแปลภาษา' },
   ports:    { en:'Chatan American Village Port (West Coast) · Uruma Awase Port (East Coast)', zh:'北谷美国村渔港（西海岸）· 泡瀬漁港（东海岸）', 'zh-TW':'北谷美國村漁港（西海岸）· 泡瀬漁港（東海岸）', ja:'北谷アメリカンビレッジ漁港（西海岸）· 泡瀬漁港（東海岸）', ko:'차탄 아메리칸 빌리지 항구 (서해안) · 우루마 아와세 항구 (동해안)', th:'ท่าเรือ Chatan American Village (ชายฝั่งตะวันตก) · ท่าเรือ Uruma Awase (ชายฝั่งตะวันออก)' },
 };
 
@@ -3588,7 +3576,7 @@ const PRO_GENERAL = {
   },
   cancellation: {
     label: { en:'Cancellation', zh:'取消政策', 'zh-TW':'取消政策', ja:'キャンセル', ko:'취소 정책', th:'นโยบายการยกเลิก' },
-    body: {"zh": "个人取消：活动日 15 天前及更早取消不收取消费；活动日前 14–7 天 50%；6–2 天 80%；前一天、当天取消或未到场 100%。天气停航单独处理，不套用个人取消收费。", "zh-TW": "個人取消：活動日 15 天前及更早取消不收取消費；活動日前 14–7 天 50%；6–2 天 80%；前一天、當天取消或未到場 100%。天氣停航單獨處理，不套用個人取消收費。", "en": "Guest cancellations: no cancellation fee 15 days or more before the activity date; 50% 14–7 days before; 80% 6–2 days before; 100% for cancellation the day before, on the activity date, or a no-show. Weather-related sailing cancellations are handled separately and are not subject to guest cancellation fees.", "ja": "お客様都合のキャンセル：活動日の15日前以前はキャンセル料なし、14〜7日前は50%、6〜2日前は80%、前日・当日のキャンセルまたは無断不参加は100%です。天候による欠航は別途対応し、お客様都合のキャンセル料は適用しません。", "ko": "고객 사정에 따른 취소: 활동일 15일 전 및 그 이전에는 취소 수수료 없음, 14–7일 전 50%, 6–2일 전 80%, 전날·당일 취소 또는 불참은 100%입니다. 날씨로 인한 결항은 별도로 처리하며 고객 취소 수수료를 적용하지 않습니다.", "th": "การยกเลิกโดยผู้เข้าร่วม: ยกเลิกก่อนวันกิจกรรม 15 วันขึ้นไปไม่มีค่าธรรมเนียม; ก่อน 14–7 วัน 50%; ก่อน 6–2 วัน 80%; ยกเลิกหนึ่งวันก่อน วันกิจกรรม หรือไม่มาตามนัด 100% การงดออกเรือเนื่องจากสภาพอากาศจะจัดการแยกต่างหาก และไม่ใช้ค่าธรรมเนียมการยกเลิกโดยผู้เข้าร่วม"}
+    body: {"zh": "个人取消：活动日 20 天前及更早取消不收取消费；活动日前 19–7 天 50%；6–2 天 80%；前一天、当天取消或未到场 100%。天气停航单独处理，不套用个人取消收费。", "zh-TW": "個人取消：活動日 20 天前及更早取消不收取消費；活動日前 19–7 天 50%；6–2 天 80%；前一天、當天取消或未到場 100%。天氣停航單獨處理，不套用個人取消收費。", "en": "Guest cancellations: no cancellation fee 20 days or more before the activity date; 50% 19–7 days before; 80% 6–2 days before; 100% for cancellation the day before, on the activity date, or a no-show. Weather-related sailing cancellations are handled separately and are not subject to guest cancellation fees.", "ja": "お客様都合のキャンセル：活動日の20日前以前はキャンセル料なし、19〜7日前は50%、6〜2日前は80%、前日・当日のキャンセルまたは無断不参加は100%です。天候による欠航は別途対応し、お客様都合のキャンセル料は適用しません。", "ko": "고객 사정에 따른 취소: 활동일 20일 전 및 그 이전에는 취소 수수료 없음, 19–7일 전 50%, 6–2일 전 80%, 전날·당일 취소 또는 불참은 100%입니다. 날씨로 인한 결항은 별도로 처리하며 고객 취소 수수료를 적용하지 않습니다.", "th": "การยกเลิกโดยผู้เข้าร่วม: ยกเลิกก่อนวันกิจกรรม 20 วันขึ้นไปไม่มีค่าธรรมเนียม; ก่อน 19–7 วัน 50%; ก่อน 6–2 วัน 80%; ยกเลิกหนึ่งวันก่อน วันกิจกรรม หรือไม่มาตามนัด 100% การงดออกเรือเนื่องจากสภาพอากาศจะจัดการแยกต่างหาก และไม่ใช้ค่าธรรมเนียมการยกเลิกโดยผู้เข้าร่วม"}
   },
   disclaimer: {
     en: '⚠️ We provide booking coordination and translation only. All operational responsibility is with the captain and vessel.',
@@ -3695,12 +3683,12 @@ function buildServiceA(lang) {
 
 function buildIncludedBlock(lang) {
   const copy = {
-      en: { title:'Included in the price', included:['Private boat charter with a licensed local captain','Life jackets and safety equipment','English booking support and WhatsApp coordination before and on the day'], notTitle:'Not included', not:['Tackle and bait rental — approx. ¥10,000 per person, depending on the fishing style. Settled on the day; the amount is included in your card hold.','Food and drinks — please bring your own. We keep it this way because of allergies and personal preferences.'], freeTitle:'Free on request — just tell us when you book', free:['A styrofoam cooler box with ice and basic utensils so you can take your catch home (yours to keep)','Depending on the day\'s catch, the captain may prepare fresh sashimi on board — free, just ask.','Child life jackets, snorkel gear on combo trips'], foot:'None of the above options carry an extra charge from us.' },
-    zh: { title:'价格包含的内容', included:['持证当地船长的包船服务','救生衣及安全设备','出发前及当天的英语预约支持和 WhatsApp 协调'], notTitle:'价格不包含', not:['渔具和鱼饵租赁——根据钓法约 ¥10,000/人，当天支付。','食物和饮料——请自备。考虑到过敏和个人偏好，我们保持这种安排。'], freeTitle:'免费选项——预约时告诉我们', free:['冰桶、冰块和基本餐具，方便您带走渔获','船上刺身（看渔获）','儿童救生衣；组合行程提供浮潜装备'], foot:'以上选项均不会向您收取额外费用。' },
-    'zh-TW': { title:'費用包含的內容', included:['持證當地船長的包船服務','救生衣及安全設備','出發前及當天的英語預約支援與 WhatsApp 協調'], notTitle:'費用不包含', not:['釣具和魚餌租借——依釣法約 ¥10,000/人，當天支付。','食物和飲料——請自備。考慮到過敏和個人偏好，我們維持這樣的安排。'], freeTitle:'免費選項——預約時告訴我們', free:['冰桶、冰塊和基本餐具，方便您帶走漁獲','船上刺身（視當日漁獲而定）','兒童救生衣；組合行程提供浮潛裝備'], foot:'以上選項均不會向您收取額外費用。' },
-      ja: { title:'料金に含まれるもの', included:['資格を持つ地元船長による貸切ボート','ライフジャケットと安全装備','出発前と当日の英語予約サポート・WhatsApp対応'], notTitle:'含まれないもの', not:['釣具・エサのレンタルは別途（釣り方により1名あたり約10,000円目安）。当日精算、カードの与信枠（ホールド）には含まれます。','食べ物・飲み物——各自でご持参ください。アレルギーや好みに配慮し、この形にしています。'], freeTitle:'無料オプション', free:['発泡スチロールのクーラーボックス（氷・簡単な食器付き、お持ち帰り可）','船上での刺身（魚次第）','お子様用ライフジャケット、コンボ行程のシュノーケル用品'], foot:'上記のオプションに追加料金はかかりません。' },
-      ko: { title:'가격에 포함된 내용', included:['자격을 갖춘 현지 선장과의 전세 보트','구명조끼와 안전 장비','출항 전 및 당일 영어 예약 지원과 WhatsApp 조율'], notTitle:'포함되지 않는 내용', not:['낚시 장비와 미끼 대여 — 낚시 스타일에 따라 1인 약 ¥10,000, 당일 결제.','음식과 음료 — 직접 준비해 주세요. 알레르기와 개인 취향을 고려한 방식입니다.'], freeTitle:'무료 옵션 — 예약할 때 알려 주세요', free:['얼음과 기본 식기가 있는 쿨러 박스(잡은 물고기를 가져갈 수 있음)','선상 사시미(어획에 따라 가능)','어린이 구명조끼, 콤보 일정의 스노클 장비'], foot:'위 옵션에는 추가 요금이 없습니다.' },
-    th: { title:'สิ่งที่รวมอยู่ในราคา', included:['เรือเช่าเหมาลำพร้อมกัปตันท้องถิ่นที่มีใบอนุญาต','เสื้อชูชีพและอุปกรณ์ความปลอดภัย','การจองภาษาอังกฤษและประสานงาน WhatsApp ก่อนและในวันเดินทาง'], notTitle:'ไม่รวม', not:['ค่าเช่าอุปกรณ์และเหยื่อ — ประมาณ ¥10,000 ต่อคน ขึ้นอยู่กับวิธีตกปลา ชำระในวันเดินทาง','อาหารและเครื่องดื่ม — โปรดนำมาเอง เราจัดแบบนี้เพื่อคำนึงถึงอาการแพ้และความชอบส่วนบุคคล'], freeTitle:'ตัวเลือกฟรี — แจ้งเราเมื่อจอง', free:['กล่องเก็บความเย็นพร้อมน้ำแข็งและอุปกรณ์พื้นฐานเพื่อนำปลาที่จับได้กลับ','ซาชิมิบนเรือ (ขึ้นอยู่กับปลาที่จับได้)','เสื้อชูชีพเด็ก อุปกรณ์ดำน้ำตื้นสำหรับทริปคอมโบ'], foot:'ตัวเลือกข้างต้นไม่มีค่าใช้จ่ายเพิ่มเติมจากเรา' }
+      en: { title:'Included in the price', included:['Private boat charter with a licensed local captain','Life jackets and safety equipment','English booking support and WhatsApp coordination before and on the day'], notTitle:'Not included', not:['Half-day: Rental equipment is included in the charter fee. Full-day: Tackle and bait rental — approx. ¥10,000 per person, depending on the fishing style. Settled on the day; the amount is included in your card hold.','Food and drinks — please bring your own. We keep it this way because of allergies and personal preferences.'], freeTitle:'Free on request — just tell us when you book', free:['A styrofoam cooler box with ice and basic utensils so you can take your catch home (yours to keep)','If the catch and conditions allow, the captain may prepare some as sashimi on board — this is not guaranteed.','Child life jackets, snorkel gear on combo trips'], foot:'None of the above options carry an extra charge from us.' },
+    zh: { title:'价格包含的内容', included:['持证当地船长的包船服务','救生衣及安全设备','出发前及当天的英语预约支持和 WhatsApp 协调'], notTitle:'价格不包含', not:['半日: 租赁装备已包含在包船费用内。 一日: 渔具和鱼饵租赁——根据钓法约 ¥10,000/人，当天支付。','食物和饮料——请自备。考虑到过敏和个人偏好，我们保持这种安排。'], freeTitle:'免费选项——预约时告诉我们', free:['冰桶、冰块和基本餐具，方便您带走渔获','条件合适时，船长可能会在船上把渔获做成刺身，不保证。','儿童救生衣；组合行程提供浮潜装备'], foot:'以上选项均不会向您收取额外费用。' },
+    'zh-TW': { title:'費用包含的內容', included:['持證當地船長的包船服務','救生衣及安全設備','出發前及當天的英語預約支援與 WhatsApp 協調'], notTitle:'費用不包含', not:['半日: 租借裝備已包含在包船費用內。 一日: 釣具和魚餌租借——依釣法約 ¥10,000/人，當天支付。','食物和飲料——請自備。考慮到過敏和個人偏好，我們維持這樣的安排。'], freeTitle:'免費選項——預約時告訴我們', free:['冰桶、冰塊和基本餐具，方便您帶走漁獲','條件合適時，船長可能會在船上把漁獲做成刺身，不保證。','兒童救生衣；組合行程提供浮潛裝備'], foot:'以上選項均不會向您收取額外費用。' },
+      ja: { title:'料金に含まれるもの', included:['資格を持つ地元船長による貸切ボート','ライフジャケットと安全装備','出発前と当日の英語予約サポート・WhatsApp対応'], notTitle:'含まれないもの', not:['半日: レンタル装備はチャーター料金に含まれます。 一日: 釣具・エサのレンタルは別途（釣り方により1名あたり約10,000円目安）。当日精算、カードの与信枠（ホールド）には含まれます。','食べ物・飲み物——各自でご持参ください。アレルギーや好みに配慮し、この形にしています。'], freeTitle:'無料オプション', free:['発泡スチロールのクーラーボックス（氷・簡単な食器付き、お持ち帰り可）','釣果や海況が合えば、船長が船上で刺身にすることがあります（お約束はできません）。','お子様用ライフジャケット、コンボ行程のシュノーケル用品'], foot:'上記のオプションに追加料金はかかりません。' },
+      ko: { title:'가격에 포함된 내용', included:['자격을 갖춘 현지 선장과의 전세 보트','구명조끼와 안전 장비','출항 전 및 당일 영어 예약 지원과 WhatsApp 조율'], notTitle:'포함되지 않는 내용', not:['반일: 장비 렌탈은 전세 요금에 포함되어 있습니다. 종일: 낚시 장비와 미끼 대여 — 낚시 스타일에 따라 1인 약 ¥10,000, 당일 결제.','음식과 음료 — 직접 준비해 주세요. 알레르기와 개인 취향을 고려한 방식입니다.'], freeTitle:'무료 옵션 — 예약할 때 알려 주세요', free:['얼음과 기본 식기가 있는 쿨러 박스(잡은 물고기를 가져갈 수 있음)','조과와 바다 상황이 맞으면 선장이 배 위에서 회를 떠 드릴 수도 있습니다. 다만 보장되는 서비스는 아닙니다.','어린이 구명조끼, 콤보 일정의 스노클 장비'], foot:'위 옵션에는 추가 요금이 없습니다.' },
+    th: { title:'สิ่งที่รวมอยู่ในราคา', included:['เรือเช่าเหมาลำพร้อมกัปตันท้องถิ่นที่มีใบอนุญาต','เสื้อชูชีพและอุปกรณ์ความปลอดภัย','การจองภาษาอังกฤษและประสานงาน WhatsApp ก่อนและในวันเดินทาง'], notTitle:'ไม่รวม', not:['ครึ่งวัน: ค่าเช่าอุปกรณ์รวมอยู่ในค่าเหมาลำแล้ว เต็มวัน: ค่าเช่าอุปกรณ์และเหยื่อ — ประมาณ ¥10,000 ต่อคน ขึ้นอยู่กับวิธีตกปลา ชำระในวันเดินทาง','อาหารและเครื่องดื่ม — โปรดนำมาเอง เราจัดแบบนี้เพื่อคำนึงถึงอาการแพ้และความชอบส่วนบุคคล'], freeTitle:'ตัวเลือกฟรี — แจ้งเราเมื่อจอง', free:['กล่องเก็บความเย็นพร้อมน้ำแข็งและอุปกรณ์พื้นฐานเพื่อนำปลาที่จับได้กลับ','หากปลาที่ตกได้และสภาพทะเลเหมาะสม กัปตันอาจทำซาชิมิให้บนเรือ แต่ไม่รับประกัน','เสื้อชูชีพเด็ก อุปกรณ์ดำน้ำตื้นสำหรับทริปคอมโบ'], foot:'ตัวเลือกข้างต้นไม่มีค่าใช้จ่ายเพิ่มเติมจากเรา' }
   };
   const c = copy[lang] || copy.en;
   const list = items => items.map(item => `<li>${item}</li>`).join('');
@@ -3791,7 +3779,7 @@ function buildServiceB(lang) {
       <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:.75rem">
         ${[
           { icon:'🚗', en:'Hotel pick-up & drop-off', zh:'接送酒店', 'zh-TW':'接送酒店', ja:'ホテル送迎' },
-          { icon:'🔪', en:'Sashimi prepared on board', zh:'船上处理刺身', 'zh-TW':'船上處理刺身', ja:'船上での刺身処理' },
+          { icon:'🔪', en:'If the catch and conditions allow, the captain may prepare some as sashimi on board — this is not guaranteed.', zh:'条件合适时，船长可能会在船上把渔获做成刺身，不保证。', 'zh-TW':'條件合適時，船長可能會在船上把漁獲做成刺身，不保證。', ja:'釣果や海況が合えば、船長が船上で刺身にすることがあります（お約束はできません）。' },
           { icon:'🥢', en:'Soy sauce · Wasabi · Chopsticks', zh:'提供酱油芥末筷子', 'zh-TW':'提供醬油芥末筷子', ja:'醤油・わさび・箸付き' },
           { icon:'🏨', en:'Bring catch back to hotel', zh:'带回酒店共享', 'zh-TW':'帶回酒店共享', ja:'ホテルに持ち帰り' },
           { icon:'📱', en:'Translation app communication', zh:'翻译App全程辅助', 'zh-TW':'翻譯App全程輔助', ja:'翻訳アプリでサポート' },
@@ -4379,17 +4367,17 @@ const FAQS = [
   },
   {
     "q_zh": "天气不好或想取消，怎么办？",
-    "a_zh": "是否出航由船长根据天气和海况判断，我们通常会在前一晚再次联系确认。个人取消或改期请尽早联系；具体取消费用和退款安排，按预约时确认的对应方案条款执行。 个人取消：活动日 15 天前及更早取消不收取消费；活动日前 14–7 天 50%；6–2 天 80%；前一天、当天取消或未到场 100%。天气停航单独处理，不套用个人取消收费。",
+    "a_zh": "是否出航由船长根据天气和海况判断，我们通常会在前一晚再次联系确认。个人取消或改期请尽早联系；具体取消费用和退款安排，按预约时确认的对应方案条款执行。 个人取消：活动日 20 天前及更早取消不收取消费；活动日前 19–7 天 50%；6–2 天 80%；前一天、当天取消或未到场 100%。天气停航单独处理，不套用个人取消收费。",
     "q_zh-TW": "天氣不好或想取消，怎麼辦？",
-    "a_zh-TW": "是否出航由船長根據天氣和海況判斷，我們通常會在前一晚再次聯絡確認。個人取消或改期請儘早聯絡；具體取消費用和退款安排，按預約時確認的對應方案條款執行。 個人取消：活動日 15 天前及更早取消不收取消費；活動日前 14–7 天 50%；6–2 天 80%；前一天、當天取消或未到場 100%。天氣停航單獨處理，不套用個人取消收費。",
+    "a_zh-TW": "是否出航由船長根據天氣和海況判斷，我們通常會在前一晚再次聯絡確認。個人取消或改期請儘早聯絡；具體取消費用和退款安排，按預約時確認的對應方案條款執行。 個人取消：活動日 20 天前及更早取消不收取消費；活動日前 19–7 天 50%；6–2 天 80%；前一天、當天取消或未到場 100%。天氣停航單獨處理，不套用個人取消收費。",
     "q_en": "What if the weather is bad or I want to cancel?",
-    "a_en": "The captain decides whether to sail based on weather and sea conditions. We usually contact you again the evening before to confirm. Contact us early for a personal cancellation or date change; cancellation fees and refund arrangements follow the terms of the relevant plan confirmed when booking. Guest cancellations: no cancellation fee 15 days or more before the activity date; 50% 14–7 days before; 80% 6–2 days before; 100% for cancellation the day before, on the activity date, or a no-show. Weather-related sailing cancellations are handled separately and are not subject to guest cancellation fees.",
+    "a_en": "The captain decides whether to sail based on weather and sea conditions. We usually contact you again the evening before to confirm. Contact us early for a personal cancellation or date change; cancellation fees and refund arrangements follow the terms of the relevant plan confirmed when booking. Guest cancellations: no cancellation fee 20 days or more before the activity date; 50% 19–7 days before; 80% 6–2 days before; 100% for cancellation the day before, on the activity date, or a no-show. Weather-related sailing cancellations are handled separately and are not subject to guest cancellation fees.",
     "q_ja": "悪天候やキャンセルの場合は？",
-    "a_ja": "天候と海況に基づき船長が出航の可否を判断します。通常、前夜に改めてご連絡して確認します。お客様都合のキャンセルや日程変更は早めにご連絡ください。具体的なキャンセル料や返金は、予約時に確認した該当プランの規定に従います。 お客様都合のキャンセル：活動日の15日前以前はキャンセル料なし、14〜7日前は50%、6〜2日前は80%、前日・当日のキャンセルまたは無断不参加は100%です。天候による欠航は別途対応し、お客様都合のキャンセル料は適用しません。",
+    "a_ja": "天候と海況に基づき船長が出航の可否を判断します。通常、前夜に改めてご連絡して確認します。お客様都合のキャンセルや日程変更は早めにご連絡ください。具体的なキャンセル料や返金は、予約時に確認した該当プランの規定に従います。 お客様都合のキャンセル：活動日の20日前以前はキャンセル料なし、19〜7日前は50%、6〜2日前は80%、前日・当日のキャンセルまたは無断不参加は100%です。天候による欠航は別途対応し、お客様都合のキャンセル料は適用しません。",
     "q_ko": "날씨가 나쁘거나 취소하고 싶으면 어떻게 하나요?",
-    "a_ko": "출항 여부는 날씨와 바다 상태에 따라 선장이 판단하며 보통 전날 밤 다시 연락하여 확인합니다. 개인 사정에 따른 취소나 날짜 변경은 일찍 연락해 주세요. 구체적인 취소 수수료와 환불은 예약 시 확인한 해당 상품 약관에 따릅니다. 고객 사정에 따른 취소: 활동일 15일 전 및 그 이전에는 취소 수수료 없음, 14–7일 전 50%, 6–2일 전 80%, 전날·당일 취소 또는 불참은 100%입니다. 날씨로 인한 결항은 별도로 처리하며 고객 취소 수수료를 적용하지 않습니다.",
+    "a_ko": "출항 여부는 날씨와 바다 상태에 따라 선장이 판단하며 보통 전날 밤 다시 연락하여 확인합니다. 개인 사정에 따른 취소나 날짜 변경은 일찍 연락해 주세요. 구체적인 취소 수수료와 환불은 예약 시 확인한 해당 상품 약관에 따릅니다. 고객 사정에 따른 취소: 활동일 20일 전 및 그 이전에는 취소 수수료 없음, 19–7일 전 50%, 6–2일 전 80%, 전날·당일 취소 또는 불참은 100%입니다. 날씨로 인한 결항은 별도로 처리하며 고객 취소 수수료를 적용하지 않습니다.",
     "q_th": "ถ้าอากาศไม่ดีหรือต้องการยกเลิก ทำอย่างไร?",
-    "a_th": "กัปตันตัดสินใจออกเรือตามสภาพอากาศและทะเล โดยปกติเราจะติดต่ออีกครั้งในคืนก่อนกิจกรรมเพื่อยืนยัน หากต้องการยกเลิกหรือเปลี่ยนวันด้วยเหตุส่วนตัว กรุณาติดต่อโดยเร็ว ค่าธรรมเนียมยกเลิกและการคืนเงินให้เป็นไปตามข้อกำหนดของแผนที่ยืนยันเมื่อจอง การยกเลิกโดยผู้เข้าร่วม: ยกเลิกก่อนวันกิจกรรม 15 วันขึ้นไปไม่มีค่าธรรมเนียม; ก่อน 14–7 วัน 50%; ก่อน 6–2 วัน 80%; ยกเลิกหนึ่งวันก่อน วันกิจกรรม หรือไม่มาตามนัด 100% การงดออกเรือเนื่องจากสภาพอากาศจะจัดการแยกต่างหาก และไม่ใช้ค่าธรรมเนียมการยกเลิกโดยผู้เข้าร่วม"
+    "a_th": "กัปตันตัดสินใจออกเรือตามสภาพอากาศและทะเล โดยปกติเราจะติดต่ออีกครั้งในคืนก่อนกิจกรรมเพื่อยืนยัน หากต้องการยกเลิกหรือเปลี่ยนวันด้วยเหตุส่วนตัว กรุณาติดต่อโดยเร็ว ค่าธรรมเนียมยกเลิกและการคืนเงินให้เป็นไปตามข้อกำหนดของแผนที่ยืนยันเมื่อจอง การยกเลิกโดยผู้เข้าร่วม: ยกเลิกก่อนวันกิจกรรม 20 วันขึ้นไปไม่มีค่าธรรมเนียม; ก่อน 19–7 วัน 50%; ก่อน 6–2 วัน 80%; ยกเลิกหนึ่งวันก่อน วันกิจกรรม หรือไม่มาตามนัด 100% การงดออกเรือเนื่องจากสภาพอากาศจะจัดการแยกต่างหาก และไม่ใช้ค่าธรรมเนียมการยกเลิกโดยผู้เข้าร่วม"
   },
   {
     "q_zh": "要自己带吃喝吗？钓到的鱼怎么安排？",
@@ -4468,12 +4456,12 @@ const FAQS = [
     "q_ja": "貸切チャーターは何名まで参加できますか？",
     "q_ko": "전세 낚시 차터는 몇 명까지 참여할 수 있나요?",
     "q_th": "เรือเช่าเหมาลำส่วนตัวเข้าร่วมได้กี่คน?",
-    "a_en": "Private charters are for your group only and can take up to 12 people. For 2–3 people, the charter price is the boat price split by your group; current private charter examples are ¥70,000 for a half-day or ¥130,000 for a full-day, depending on the selected package.",
-    "a_zh": "包船只接待你们一组，最多 12 人。2–3 人参加时，包船价按整船价格由同行人数分摊；现有私人包船示例为半日 ¥70,000 或全天 ¥130,000，具体取决于所选方案。",
-    "a_zh-TW": "包船只接待您們一組，最多 12 人。2–3 人參加時，包船價按整船價格由同行人數分攤；現有私人包船示例為半日 ¥70,000 或全天 ¥130,000，具體取決於所選方案。",
-    "a_ja": "貸切チャーターはグループ専用で、最大12名まで参加できます。2〜3名の場合は船単位の料金を人数で割る形です。現在の貸切例は半日¥70,000、または終日¥130,000です。",
-    "a_ko": "전세 차터는 귀하의 그룹만 이용하며 최대 12명까지 가능합니다. 2~3명은 선박 전체 요금을 그룹 인원으로 나누는 방식이며, 현재 전세 예시는 반일 ¥70,000 또는 종일 ¥130,000입니다.",
-    "a_th": "เรือเช่าเหมาลำเป็นของกลุ่มคุณเท่านั้น รองรับได้สูงสุด 12 คน สำหรับ 2–3 คน ค่าเช่าเหมาลำเป็นราคารวมทั้งลำแล้วแบ่งกันในกลุ่ม ตัวอย่างปัจจุบันคือครึ่งวัน ¥70,000 หรือเต็มวัน ¥130,000 ขึ้นอยู่กับแพ็กเกจที่เลือก"
+    "a_en": "Private charters are for your group only. Group size depends on the fishing style: up to 4 guests for GT fishing, and 6–10 guests for other styles. We'll confirm the number when you book. For 2–3 people, the charter price is the boat price split by your group; current private charter examples are ¥80,000 for a half-day or ¥130,000 for a full-day, depending on the selected package.",
+    "a_zh": "包船只接待你们一组。人数看钓法：GT 最多 4 人，其他钓法 6–10 人，预约时我们会按钓法确认。2–3 人参加时，包船价按整船价格由同行人数分摊；现有私人包船示例为半日 ¥80,000 或全天 ¥130,000，具体取决于所选方案。",
+    "a_zh-TW": "包船只接待您們一組。人數依釣法而定：GT 最多 4 人，其他釣法 6–10 人，預約時我們會依釣法確認。2–3 人參加時，包船價按整船價格由同行人數分攤；現有私人包船示例為半日 ¥80,000 或全天 ¥130,000，具體取決於所選方案。",
+    "a_ja": "貸切チャーターはグループ専用です。定員は釣り方によって異なり、GTは最大4名、その他の釣りは6〜10名です。ご予約時に釣り方に合わせてご案内します。2〜3名の場合は船単位の料金を人数で割る形です。現在の貸切例は半日¥80,000、または終日¥130,000です。",
+    "a_ko": "전세 차터는 고객님 일행만 이용합니다. 인원은 낚시 방식에 따라 달라지며, GT 낚시는 최대 4명, 그 외 낚시는 6~10명입니다. 예약 시 낚시 방식에 맞춰 안내해 드립니다. 2~3명은 선박 전체 요금을 그룹 인원으로 나누는 방식이며, 현재 전세 예시는 반일 ¥80,000 또는 종일 ¥130,000입니다.",
+    "a_th": "เรือเช่าเหมาลำใช้เฉพาะกลุ่มของคุณเท่านั้น จำนวนคนขึ้นอยู่กับรูปแบบการตกปลา: ตกปลา GT ได้สูงสุด 4 คน ส่วนรูปแบบอื่น 6–10 คน เราจะยืนยันจำนวนตอนจอง สำหรับ 2–3 คน ค่าเช่าเหมาลำเป็นราคารวมทั้งลำแล้วแบ่งกันในกลุ่ม ตัวอย่างปัจจุบันคือครึ่งวัน ¥80,000 หรือเต็มวัน ¥130,000 ขึ้นอยู่กับแพ็กเกจที่เลือก"
   },
   {
     "q_en": "How does the shared fishing boat work?",
@@ -4496,12 +4484,12 @@ const FAQS = [
     "q_ja": "無料でお願いできるオプションは何ですか？",
     "q_ko": "어떤 무료 옵션을 요청할 수 있나요?",
     "q_th": "ขอตัวเลือกฟรีอะไรได้บ้าง?",
-    "a_en": "Free on request: a styrofoam cooler box with ice and basic utensils so you can take your catch home (yours to keep); depending on the day's catch, the captain may prepare fresh sashimi on board — free, just ask; and child life jackets and snorkel gear on combo trips. None of the above options carry an extra charge from us.",
-    "a_zh": "可免费申请：带冰块和基本餐具的冰桶，方便您带走渔获；船上刺身（看渔获）；以及儿童救生衣和组合行程的浮潜装备。以上选项均不会向您收取额外费用。",
-    "a_zh-TW": "可免費申請：帶冰塊和基本餐具的冰桶，方便您帶走漁獲；船上刺身（視當日漁獲而定）；以及兒童救生衣和組合行程的浮潛裝備。以上選項均不會向您收取額外費用。",
-    "a_ja": "無料でご用意できます：発泡スチロールのクーラーボックス（氷・簡単な食器付き、お持ち帰り可）、船上での刺身（魚次第）、お子様用ライフジャケットとコンボ行程のシュノーケル用品。上記のオプションに追加料金はかかりません。",
-    "a_ko": "무료 요청 가능: 얼음과 기본 식기가 있는 쿨러 박스, 선상 사시미(어획에 따라 가능), 어린이 구명조끼와 콤보 일정의 스노클 장비입니다. 위 옵션에는 추가 요금이 없습니다.",
-    "a_th": "ขอฟรีได้: กล่องเก็บความเย็นพร้อมน้ำแข็งและอุปกรณ์พื้นฐานเพื่อนำปลาที่จับได้กลับ ซาชิมิบนเรือ (ขึ้นอยู่กับปลาที่จับได้) และเสื้อชูชีพเด็กกับอุปกรณ์ดำน้ำตื้นสำหรับทริปคอมโบ ตัวเลือกข้างต้นไม่มีค่าใช้จ่ายเพิ่มเติมจากเรา"
+    "a_en": "Free on request: a styrofoam cooler box with ice and basic utensils so you can take your catch home (yours to keep). If the catch and conditions allow, the captain may prepare some as sashimi on board — this is not guaranteed. Child life jackets and snorkel gear on combo trips. None of the above options carry an extra charge from us.",
+    "a_zh": "可免费申请：带冰块和基本餐具的冰桶，方便您带走渔获。条件合适时，船长可能会在船上把渔获做成刺身，不保证。儿童救生衣和组合行程的浮潜装备。以上选项均不会向您收取额外费用。",
+    "a_zh-TW": "可免費申請：帶冰塊和基本餐具的冰桶，方便您帶走漁獲。條件合適時，船長可能會在船上把漁獲做成刺身，不保證。兒童救生衣和組合行程的浮潛裝備。以上選項均不會向您收取額外費用。",
+    "a_ja": "無料でご用意できます：発泡スチロールのクーラーボックス（氷・簡単な食器付き、お持ち帰り可）、釣果や海況が合えば、船長が船上で刺身にすることがあります（お約束はできません）。お子様用ライフジャケットとコンボ行程のシュノーケル用品。上記のオプションに追加料金はかかりません。",
+    "a_ko": "무료 요청 가능: 얼음과 기본 식기가 있는 쿨러 박스, 조과와 바다 상황이 맞으면 선장이 배 위에서 회를 떠 드릴 수도 있습니다. 다만 보장되는 서비스는 아닙니다. 어린이 구명조끼와 콤보 일정의 스노클 장비입니다. 위 옵션에는 추가 요금이 없습니다.",
+    "a_th": "ขอฟรีได้: กล่องเก็บความเย็นพร้อมน้ำแข็งและอุปกรณ์พื้นฐานเพื่อนำปลาที่จับได้กลับ หากปลาที่ตกได้และสภาพทะเลเหมาะสม กัปตันอาจทำซาชิมิให้บนเรือ แต่ไม่รับประกัน และเสื้อชูชีพเด็กกับอุปกรณ์ดำน้ำตื้นสำหรับทริปคอมโบ ตัวเลือกข้างต้นไม่มีค่าใช้จ่ายเพิ่มเติมจากเรา"
   },
   {
     "q_en": "How early should I book a fishing charter?",
