@@ -49,3 +49,4 @@ BR-2026-060 / BR-2026-060 (2026-11-28)：仅新增当日海况新闻卡，四语
 
 ## HB-504 / HB-506 / Muse-1201-2 | 2026-12-02
 Approved fishing public copy only: remove withdrawn method, specify yellowfin, conditional sashimi, remove telephone schema, link cancellation policy, update six-language FAQ capacity and cancellation tiers, and half-day 80,000 including equipment. Full-day 130,000 plus equipment 10,000/person, night/shared plans and payment logic unchanged. Five short capacity labels await approved copy per task exception. Targeted checks pass; release receipt in handoff.
+HB-523（2026-12-02）：首页船长短标签五语按克劳德审定稿替换为 GT 4 人／其他 6–10 人，英文不变；拼船35、夜钓6及其他正文逐字未改。上线前单项校验通过，沿原Pages流程发布。
