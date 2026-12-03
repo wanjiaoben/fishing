@@ -210,3 +210,5 @@ BR-2026-060 / BR-2026-060 (2026-11-28)：仅新增当日海况新闻卡，四语
 ## HB-504 / HB-506 / Muse-1201-2 | 2026-12-02
 Approved fishing public copy only: remove withdrawn method, specify yellowfin, conditional sashimi, remove telephone schema, link cancellation policy, update six-language FAQ capacity and cancellation tiers, and half-day 80,000 including equipment. Full-day 130,000 plus equipment 10,000/person, night/shared plans and payment logic unchanged. Five short capacity labels await approved copy per task exception. Targeted checks pass; release receipt in handoff.
 HB-523（2026-12-02）：只改 index.html 的 captain 对象中五个非英文人数片段；批准依据交接箱 HB-523 J。回退锚7a262066e514a2ef6b12abe69018ae84bcdcfdbd。发布及线上回执见 /Users/jiajia/repos/HB-504/REPORT.md。
+
+HB-540 (2026-12-03): Correct English package prepayment copy to existing booking-guide card authorization explanation; specify full amount in English guide/home and Simplified/Traditional home FAQ/schema. Prices, cancellation copy, payment page/Worker/settings unchanged. Missing Japanese/Korean/Thai full-amount source awaits approved translation. Rollback base9e202bb.
