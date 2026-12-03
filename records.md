@@ -7,7 +7,7 @@
 ## 📍 当前状态
 
 - **阶段**：维护中
-- **最后更新**：2026-10-25
+- **最后更新**：2026-12-03
 - **负责人**：Wan
 
 ---
@@ -212,3 +212,8 @@ Approved fishing public copy only: remove withdrawn method, specify yellowfin, c
 HB-523（2026-12-02）：只改 index.html 的 captain 对象中五个非英文人数片段；批准依据交接箱 HB-523 J。回退锚7a262066e514a2ef6b12abe69018ae84bcdcfdbd。发布及线上回执见 /Users/jiajia/repos/HB-504/REPORT.md。
 
 HB-540 (2026-12-03): Correct English package prepayment copy to existing booking-guide card authorization explanation; specify full amount in English guide/home and Simplified/Traditional home FAQ/schema. Prices, cancellation copy, payment page/Worker/settings unchanged. Missing Japanese/Korean/Thai full-amount source awaits approved translation. Rollback base9e202bb.
+
+## HB-549 — 2026-12-03
+- 已完成：日韩泰付款 FAQ 正文和结构化数据六处仅指定第一句换为 E 审定译文，原线上句子均匹配。
+- 技术备忘：Worker、预授权页、其他语言、价格/取消规则均不改；不试单、不发信。上线验收用公开 GET 与基线逐字核对。
+- 操作日志：独立 codex/hb-549-full-authorization 候选，回退锚0dda9d4c1e5b53aaffdfc63238408564f39eca90。
