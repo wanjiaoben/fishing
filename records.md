@@ -217,3 +217,6 @@ HB-540 (2026-12-03): Correct English package prepayment copy to existing booking
 - 已完成：日韩泰付款 FAQ 正文和结构化数据六处仅指定第一句换为 E 审定译文，原线上句子均匹配。
 - 技术备忘：Worker、预授权页、其他语言、价格/取消规则均不改；不试单、不发信。上线验收用公开 GET 与基线逐字核对。
 - 操作日志：独立 codex/hb-549-full-authorization 候选，回退锚0dda9d4c1e5b53aaffdfc63238408564f39eca90。
+
+## Muse-1203-39 — 2026-12-03
+Adds approved English Day 2 (draft 52) and Day 3 (draft 54) as two guide articles, with home links and sitemap entries. Article prose is the exact handoff N copy; GT 4 / other trips 6–10 maintained, no captain/boat names. Payment, authorization, Worker, configuration and existing articles are unchanged. Release receipt is recorded in the handoff; rollback base 8eeee97.
