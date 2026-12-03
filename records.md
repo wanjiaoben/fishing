@@ -220,3 +220,6 @@ HB-540 (2026-12-03): Correct English package prepayment copy to existing booking
 
 ## Muse-1203-39 — 2026-12-03
 Adds approved English Day 2 (draft 52) and Day 3 (draft 54) as two guide articles, with home links and sitemap entries. Article prose is the exact handoff N copy; GT 4 / other trips 6–10 maintained, no captain/boat names. Payment, authorization, Worker, configuration and existing articles are unchanged. Release receipt is recorded in the handoff; rollback base 8eeee97.
+
+## Muse-1203-40 — 2026-12-03
+Adds approved Traditional Chinese charter comparison (draft 34), home link and sitemap. Per handoff, changes only capacity wording from 最多 12 人 to 一般為 6–10 人（GT 行程為 4 人）; all other prose preserved. Payment/authorization/Worker/settings unchanged. Rollback base 0ac160ad.
