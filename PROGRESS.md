@@ -52,3 +52,6 @@ Approved fishing public copy only: remove withdrawn method, specify yellowfin, c
 HB-523（2026-12-02）：首页船长短标签五语按克劳德审定稿替换为 GT 4 人／其他 6–10 人，英文不变；拼船35、夜钓6及其他正文逐字未改。上线前单项校验通过，沿原Pages流程发布。
 
 HB-540 (2026-12-03): Correct English package prepayment copy to existing booking-guide card authorization explanation; specify full amount in English guide/home and Simplified/Traditional home FAQ/schema. Prices, cancellation copy, payment page/Worker/settings unchanged. Missing Japanese/Korean/Thai full-amount source awaits approved translation. Rollback base9e202bb.
+
+## HB-549 — 2026-12-03
+B内容：按 E 审定日韩泰第一句补全额预授权，首页FAQ正文/JSON-LD共六处；不改其余句子、价格、取消规则和支付入口。独立PR/Pages上线并核对公开基线。
