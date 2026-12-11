@@ -717,8 +717,8 @@ const LOGS = [
     body_zh: "强风铁板钓行程。一整天潮流不动，在艰难条件下四处跑动寻找鱼点。最终还是钓获红甘鲹！恶劣条件下只要不放弃，就有收获。",
     body_en: "Jigging through strong winds all day. The tides barely moved, so we covered a lot of water. Kept our heads down and landed kanpachi. Never give up — that was the lesson today.",
     photos: ["2026-05-11-001.jpg"],
-    fish_caught_ja: ["カンパチ", "サワラ", "シイラ"],
-    fish_caught_zh: ["红甘鲹", "沙梭", "鬼头刀"],
+    fish_caught_ja: ["カンパチ", "カマスサワラ", "シイラ"],
+    fish_caught_zh: ["红甘鲹", "刺鲅", "鬼头刀"],
     fish_caught_en: ["Greater Amberjack", "Wahoo", "Mahi-mahi"],
     method_ja: "ジギング",
     method_zh: "铁板钓",
@@ -1823,7 +1823,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
       "@type": "Service",
       "@id": "https://fishing.nice.okinawa/#service-experience-fishing",
       "name": "Experience Fishing — Shared Boat",
-      "description": "A relaxed shared-boat sea fishing experience from Kadena Fishing Port. Half-day ¥12,000 per person or full-day ¥18,000 per person; under 12 half-day ¥8,000 per person. Perfect for first-timers, families, couples and tourists. All equipment provided. Booking coordinated with the local captain.",
+      "description": "A relaxed 2-hour shared-boat sea fishing experience from Kadena Fishing Port. Perfect for first-timers, families, couples and tourists. All equipment provided, up to 35 people. We coordinate the booking for you.",
       "provider": { "@id": "https://fishing.nice.okinawa/#business" },
       "areaServed": "Kadena Fishing Port",
       "offers": { "@id": "https://fishing.nice.okinawa/#offer-experience-fishing" }
@@ -1835,7 +1835,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
       "priceSpecification": {
         "@type": "PriceSpecification",
         "priceCurrency": "JPY",
-        "description": "¥12,000 per person half-day; ¥18,000 per person full-day; under 12 half-day ¥8,000 per person."
+        "description": "Price on request."
       }
     },
     {
@@ -2042,7 +2042,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "en",
-            "text": "Private-boat sea fishing uses a preauthorization for the full amount to hold your booking, with cash as the main payment method on the activity day. Confirm other payment methods in advance. A preauthorization temporarily holds available funds; it is not an actual payment. Payment methods for other sea-fishing products are confirmed for the specific plan."
+            "text": "Private charters are held with a credit card pre-authorization for the full amount. A pre-authorization only temporarily holds the amount on your card; it is not an actual payment. For other sea-fishing products, the payment method is confirmed for each plan."
           }
         },
         {
@@ -2092,7 +2092,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "en",
-            "text": "Take motion sickness tablets 1–2 hours before, stay hydrated, eat light, and keep your eyes on the horizon. We can recommend what to grab locally."
+            "text": "Take motion sickness tablets 1–2 hours before departure, stay hydrated, eat light, and keep your eyes on the horizon. Motion sickness tablets from any pharmacy are fine, and we can recommend one if you like."
           }
         },
         {
@@ -2229,7 +2229,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "zh-Hans",
-            "text": "私人船海钓采用全额预授权保留预约，活动当天以现金付款为主；其他支付方式请提前确认。预授权只是暂时冻结额度，不是实际付款。其他海钓商品按具体方案确认付款方式。"
+            "text": "私人包船海钓用信用卡做全额预授权来保留预约。预授权只是暂时冻结额度，不是实际付款。其他海钓商品按具体方案确认付款方式。"
           }
         },
         {
@@ -2279,7 +2279,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "zh-Hans",
-            "text": "出发前1-2小时服用晕船药，保持补水，吃清淡食物，眼望地平线。我们可以推荐当地的晕船药（成人推荐大白兔）。"
+            "text": "出发前1-2小时服用晕船药，保持补水，吃清淡食物，眼望地平线。药店买得到的晕船药就可以，需要的话我们也可以帮你推荐。"
           }
         },
         {
@@ -2416,7 +2416,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "zh-Hant",
-            "text": "私人船海釣採用全額預授權保留預約，活動當天以現金付款為主；其他支付方式請提前確認。預授權只是暫時凍結額度，不是實際付款。其他海釣商品按具體方案確認付款方式。"
+            "text": "私人包船海釣用信用卡做全額預授權來保留預約。預授權只是暫時凍結額度，不是實際付款。其他海釣商品依具體方案確認付款方式。"
           }
         },
         {
@@ -2466,7 +2466,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "zh-Hant",
-            "text": "出發前1-2小時服用暈船藥，保持補水，吃清淡食物，眼望地平線。我們可以推薦當地的暈船藥。"
+            "text": "出發前1-2小時服用暈船藥，保持補水，吃清淡食物，眼望地平線。藥局買得到的暈船藥就可以，需要的話我們也可以幫您推薦。"
           }
         },
         {
@@ -2603,7 +2603,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "ja",
-            "text": "貸切船の海釣りは、料金全額分の事前承認で予約を確保し、活動当日は主に現金でお支払いいただきます。他の支払方法は事前にご確認ください。事前承認は利用可能枠を一時的に確保するもので、実際の支払いではありません。その他の海釣り商品の支払方法は各プランに応じて確認します。"
+            "text": "貸切船の海釣りは、クレジットカードで料金全額分の事前承認を行い、予約を確保します。事前承認は利用可能枠を一時的に確保するもので、実際の支払いではありません。その他の海釣り商品の支払方法は各プランに応じて確認します。"
           }
         },
         {
@@ -2653,7 +2653,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "ja",
-            "text": "出発1〜2時間前に酔い止めを服用し、水分補給、軽食、水平線を見ることをお勧めします。"
+            "text": "出発1〜2時間前に酔い止めを服用し、水分補給、軽めの食事を心がけ、水平線を見るようにしましょう。酔い止めは薬局で買えるもので大丈夫です。ご希望があればおすすめもお伝えします。"
           }
         },
         {
@@ -2790,7 +2790,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "ko",
-            "text": "단독 대절선 바다낚시는 요금 전액에 대한 사전 승인으로 예약을 확보하며 활동 당일 현금 결제가 기본입니다. 다른 결제 방법은 미리 확인해 주세요. 사전 승인은 한도를 일시적으로 확보하는 것이며 실제 결제가 아닙니다. 다른 바다낚시 상품은 해당 상품에 따라 결제 방법을 확인합니다."
+            "text": "프라이빗 전세 바다낚시는 신용카드로 요금 전액을 사전 승인(가승인)해 예약을 확보합니다. 사전 승인은 카드 한도에서 해당 금액을 일시적으로 묶어 두는 것으로, 실제 결제가 아닙니다. 그 밖의 바다낚시 상품은 플랜에 따라 결제 방법을 확인해 드립니다."
           }
         },
         {
@@ -2840,7 +2840,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "ko",
-            "text": "출발 1~2시간 전 멀미약 복용, 수분 보충, 가벼운 식사, 수평선을 바라보세요. 현지에서 구할 수 있는 것을 추천해 드릴 수 있습니다."
+            "text": "출발 1~2시간 전에 멀미약을 드시고, 수분을 충분히 섭취하고, 가볍게 식사하고, 수평선을 바라보세요. 멀미약은 약국에서 살 수 있는 것이면 충분하며, 원하시면 추천해 드립니다."
           }
         },
         {
@@ -2977,7 +2977,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "th",
-            "text": "การตกปลาทะเลด้วยเรือเหมาส่วนตัวใช้การกันวงเงินล่วงหน้าเต็มจำนวนค่าบริการเพื่อรักษาการจอง และในวันกิจกรรมชำระเป็นเงินสดเป็นหลัก วิธีชำระอื่นกรุณายืนยันล่วงหน้า การกันวงเงินเป็นเพียงการสำรองวงเงินชั่วคราว ไม่ใช่การชำระเงินจริง ผลิตภัณฑ์ตกปลาทะเลอื่นให้ยืนยันวิธีชำระตามแผนที่เลือก"
+            "text": "การตกปลาทะเลด้วยเรือเหมาส่วนตัวจะกันวงเงินบัตรเครดิตเต็มจำนวนค่าบริการเพื่อรักษาการจอง การกันวงเงินเป็นเพียงการสำรองวงเงินชั่วคราว ไม่ใช่การชำระเงินจริง สำหรับบริการตกปลาทะเลอื่นๆ จะยืนยันวิธีชำระเงินตามแต่ละแผน"
           }
         },
         {
@@ -3027,7 +3027,7 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
           "acceptedAnswer": {
             "@type": "Answer",
             "inLanguage": "th",
-            "text": "รับประทานยาแก้เมาเรือ 1-2 ชั่วโมงก่อน ดื่มน้ำให้เพียงพอ ทานอาหารเบาๆ และมองที่ขอบฟ้า เราแนะนำยาที่หาได้ในท้องถิ่นได้"
+            "text": "รับประทานยาแก้เมาเรือ 1-2 ชั่วโมงก่อนออกเดินทาง ดื่มน้ำให้เพียงพอ ทานอาหารเบาๆ และมองที่ขอบฟ้า ยาแก้เมาเรือที่ซื้อได้ตามร้านขายยาก็ใช้ได้ หากต้องการ เรายินดีแนะนำให้"
           }
         },
         {
@@ -3495,7 +3495,7 @@ const SERVICE_A = {
   badge: { en:'Shared Boat · Beginners & Families', zh:'拼船 · 初学者与家庭', 'zh-TW':'拼船 · 初學者與家庭', ja:'乗合 · 初心者・ファミリー歓迎', ko:'합승 보트 · 초보자 & 가족', th:'เรือร่วม · ผู้เริ่มต้น & ครอบครัว' },
   title: { en:'Experience Fishing — Shared Boat', zh:'体验钓鱼（拼船）', 'zh-TW':'體驗釣魚（拼船）', ja:'体験釣り（乗合）', ko:'체험 낚시 — 합승 보트', th:'ประสบการณ์ตกปลา — เรือร่วม' },
   desc: {
-    en: 'A relaxed shared-boat sea fishing experience from Kadena Fishing Port. Half-day ¥12,000 per person or full-day ¥18,000 per person; under 12 half-day ¥8,000 per person. Perfect for first-timers, families, couples and tourists. All equipment provided. We coordinate booking with the local captain.',
+    en: 'A relaxed 2-hour shared-boat sea fishing experience from Kadena Fishing Port. Perfect for first-timers, families, couples and tourists. All equipment provided, up to 35 people. We coordinate the booking for you.',
     zh: '从嘉手纳渔港出发，轻松愉快的2小时拼船体验钓鱼。非常适合初次体验者、家庭、情侣和游客。全装备提供，最多35人。我们负责协调预约。',
     'zh-TW': '從嘉手納漁港出發，輕鬆愉快的2小時拼船體驗釣魚。非常適合初次體驗者、家庭、情侶和遊客。全裝備提供，最多35人。我們負責協調預約。',
     ja: '嘉手納漁港から出船する2時間の乗合釣り体験。初めての方、ご家族、カップル、観光客に最適。全装備提供。最大35名。予約コーディネート対応。',
@@ -3505,7 +3505,7 @@ const SERVICE_A = {
   port:     { en:'Kadena Fishing Port', zh:'嘉手纳渔港', 'zh-TW':'嘉手納漁港', ja:'嘉手納漁港', ko:'가데나 어항', th:'ท่าเรือประมง Kadena' },
   duration: { en:'2 hours', zh:'2小时', 'zh-TW':'2小時', ja:'2時間', ko:'2시간', th:'2 ชั่วโมง' },
   capacity: { en:'Up to 35 people / shared boat', zh:'最多35人 / 拼船', 'zh-TW':'最多35人 / 拼船', ja:'最大35名 / 乗合', ko:'최대 35명 / 합승 보트', th:'สูงสุด 35 คน / เรือร่วม' },
-  price:    { en:'¥12,000/person half-day · ¥18,000/person full-day · under 12 half-day ¥8,000/person', zh:'半日¥12,000/人 · 全天¥18,000/人 · 12岁以下半日¥8,000/人', ja:'半日¥12,000/人 · 終日¥18,000/人 · 12歳未満は半日¥8,000/人', ko:'반일 ¥12,000/인 · 종일 ¥18,000/인 · 12세 미만 반일 ¥8,000/인', th:'ครึ่งวัน ¥12,000/คน · เต็มวัน ¥18,000/คน · ต่ำกว่า 12 ปีครึ่งวัน ¥8,000/คน' },
+  price:    { en:'Price on request', zh:'价格请询价', ja:'料金はお問い合わせください', ko:'요금은 문의해 주세요', th:'สอบถามราคา' },
   note:     {
     en: 'All equipment, life jackets and instruction provided on the day. We act as booking coordinator only — all on-site activities, safety and operations are the responsibility of the captain and vessel. Please follow the captain\'s instructions at all times.',
     zh: '当天提供全部装备、救生衣和钓鱼指导。本预约由我们协调安排，现场活动、安全及运营责任由现场船家负责，请全程听从船长指挥。',
@@ -3574,8 +3574,8 @@ const SERVICE_B_PLANS = [
     price:{ en:'Overnight charter (1 night / 2 days to 2 nights / 3 days): ¥140,000 – ¥470,000 per boat', zh:'船宿包船（1泊2日～2泊3日）：每艘 ¥140,000–¥470,000', 'zh-TW':'船宿包船（1泊2日～2泊3日）：每艘 ¥140,000–¥470,000', ja:'船中泊チャーター（1泊2日〜2泊3日）：1隻 ¥140,000〜¥470,000', ko:'선상 숙박 전세 (1박 2일〜2박 3일): 1척 ¥140,000〜¥470,000', th:'เหมาลำค้างคืน (1 คืน 2 วัน ถึง 2 คืน 3 วัน): ลำละ ¥140,000–¥470,000' },
     price_note:{ en:'Rental equipment is arranged according to the itinerary — please ask when you contact us.<br>Final quote depends on the plan, date and group size — please contact us for a quote.', zh:'租赁装备按行程安排，咨询时请一并确认。<br>最终报价按行程、日期与人数确定，欢迎咨询。', 'zh-TW':'租借裝備依行程安排，洽詢時請一併確認。<br>最終報價依行程、日期與人數決定，歡迎洽詢。', ja:'レンタル装備は行程に応じてご案内します。お問い合わせの際にご確認ください。<br>最終料金はプラン・日程・人数により決定します。お気軽にお問い合わせください。', ko:'장비 렌탈은 일정에 따라 안내해 드립니다. 문의하실 때 함께 확인해 주세요.<br>최종 요금은 플랜·날짜·인원에 따라 결정됩니다. 편하게 문의해 주세요.', th:'ค่าเช่าอุปกรณ์จัดเตรียมตามแผนการเดินทาง กรุณาสอบถามเมื่อติดต่อเรา<br>ราคาสุดท้ายขึ้นอยู่กับแผนการเดินทาง วันที่ และจำนวนผู้ร่วมทริป กรุณาติดต่อสอบถาม' },
     rows:[
-      { label:{ en:'Day trip', zh:'日归', ja:'日帰り', ko:'당일치기', th:'ทริปวันเดียว' }, val:'Contact us' },
-      { label:{ en:'Overnight', zh:'过夜', ja:'泊まり', ko:'숙박', th:'ค้างคืน' }, val:'Contact us' },
+      { label:{ en:'Day trip', zh:'日归', ja:'日帰り', ko:'당일치기', th:'ทริปวันเดียว' }, val:{ en:'Contact us', zh:"请联系我们", ja:"お問い合わせください" } },
+      { label:{ en:'Overnight', zh:'过夜', ja:'泊まり', ko:'숙박', th:'ค้างคืน' }, val:{ en:'Contact us', zh:"请联系我们", ja:"お問い合わせください" } },
     ],
     note:{ en:'🏝️ Ishigaki / Miyako Island fishing — please enquire directly.', zh:'🏝️ 石垣岛／宫古岛附近钓鱼，请直接咨询。', ja:'🏝️ 石垣島・宮古島周辺の釣りはお問い合わせください。', ko:'🏝️ 이시가키/미야코섬 낚시 — 직접 문의해 주세요.', th:'🏝️ ตกปลาที่เกาะอิชิงากิ/มิยาโกะ — กรุณาสอบถามโดยตรง' },
   },
@@ -3592,10 +3592,10 @@ const SERVICE_B_PLANS = [
   },
   {
     num:'06', featured:false,
-    name:{ en:'Night Fishing Charter' },
-    desc:{ en:'Night fishing is a seasonal option, generally available from around June to November. Fishing is usually less productive in winter, so we normally don\'t recommend it during the colder months.<br><br>The trip is a 4-hour private charter departing from Chatan, usually leaving around 6:00 PM and returning around 10:00 PM. Departure time varies with the season — in summer, for example, it may be around 7:00 PM.<br><br>The charter can accommodate up to 6 guests. Rental equipment is included.<br><br>The main fishing style is bait fishing, targeting species such as snapper and grouper.<br><br>Please note that seasickness can be more common at night, so we generally don\'t recommend night fishing for complete beginners.<br><br>The exact departure time and fishing plan will depend on the season, weather and sea conditions.' },
-    port:{ en:'Chatan American Village' },
-    price:'From ¥70,000 / boat',
+    name:{ en:'Night Fishing Charter', zh:"夜钓包船", ja:"夜釣りチャーター" },
+    desc:{ en:'Night fishing is a seasonal option, generally available from around June to November. Fishing is usually less productive in winter, so we normally don\'t recommend it during the colder months.<br><br>The trip is a 4-hour private charter departing from Chatan, usually leaving around 6:00 PM and returning around 10:00 PM. Departure time varies with the season — in summer, for example, it may be around 7:00 PM.<br><br>The charter can accommodate up to 6 guests. Rental equipment is included.<br><br>The main fishing style is bait fishing, targeting species such as snapper and grouper.<br><br>Please note that seasickness can be more common at night, so we generally don\'t recommend night fishing for complete beginners.<br><br>The exact departure time and fishing plan will depend on the season, weather and sea conditions.' , zh:"夜钓是季节性项目，主要在 6 月至 11 月前后。冬季鱼情较差，通常不推荐冬季夜钓。<br><br>行程为约 4 小时的私人包船，从北谷出航，通常 18:00 左右出航、22:00 左右返回。出航时间随季节调整，例如夏季可能在 19:00 左右。<br><br>每船最多 6 人，含租赁装备。<br><br>钓法以挂饵垂钓为主，主要目标鱼为笛鲷类、石斑鱼类。<br><br>夜间更容易晕船，不推荐没有海钓经验的初学者。<br><br>具体出航时间和钓鱼安排以季节、天气与当天海况为准。", ja:"夜釣りは季節限定のプランで、主に6月〜11月頃に実施しています。冬は釣果が落ちやすいため、冬の夜釣りは通常おすすめしておりません。<br><br>約4時間の貸切チャーターで、北谷から出船します。通常は18:00頃に出船し、22:00頃に帰港します。出船時間は季節に合わせて調整し、たとえば夏は19:00頃になることもあります。<br><br>1隻最大6名様まで、レンタル装備込みです。<br><br>釣り方はエサ釣りが中心で、主なターゲットはフエダイ類・ハタ類です。<br><br>夜間は日中より船酔いしやすいため、海釣りの経験がない初心者の方にはおすすめしておりません。<br><br>具体的な出船時間や釣りの内容は、季節・天候・当日の海況によって決まります。" },
+    port:{ en:'Chatan American Village', zh:"北谷美国村", ja:"北谷アメリカンビレッジ" },
+    price:{ en:'From ¥70,000 / boat', zh:"每艘 ¥70,000 起", ja:"1隻 ¥70,000〜" },
     price_note:{ en:'Rental equipment is included in the charter fee.', zh:'租赁装备已包含在包船费用内。', 'zh-TW':'租借裝備已包含在包船費用內。', ja:'レンタル装備はチャーター料金に含まれます。', ko:'장비 렌탈은 전세 요금에 포함되어 있습니다.', th:'ค่าเช่าอุปกรณ์รวมอยู่ในค่าเหมาลำแล้ว' },
     rows:[],
   },
@@ -3645,7 +3645,7 @@ const PRO_GENERAL = {
   },
   payment: {
     label: { en:'Payment', zh:'付款', 'zh-TW':'付款方式', ja:'お支払い', ko:'결제', th:'การชำระเงิน' },
-    body: { en:'Alipay · PayPay · Bank transfer · Square (credit card)', zh:'支付宝 · PayPay · 银行转账 · Square信用卡', 'zh-TW':'支付寶 · PayPay · 銀行轉帳 · Square信用卡', ja:'支付宝・PayPay・銀行振込・Square（クレカ）', ko:'알리페이 · PayPay · 계좌이체 · Square (신용카드)', th:'Alipay · PayPay · โอนเงิน · Square (บัตรเครดิต)' }
+    body: { en:'Credit card pre-authorization for the full amount', zh:'信用卡全额预授权', 'zh-TW':'信用卡全額預授權', ja:'クレジットカードによる全額の事前承認（オーソリ）', ko:'신용카드 전액 사전 승인', th:'กันวงเงินบัตรเครดิตเต็มจำนวน' }
   },
   cancellation: {
     label: { en:'Cancellation', zh:'取消政策', 'zh-TW':'取消政策', ja:'キャンセル', ko:'취소 정책', th:'นโยบายการยกเลิก' },
@@ -4188,7 +4188,7 @@ const FISHING_STYLES = [
     target: { en:'Bigfin Reef Squid (Aori) · Red Monster', zh:'アオリイカ · 红怪乌贼', 'zh-TW':'アオリイカ · 紅怪烏賊', ja:'アオリイカ（レッドモンスター）' },
     season: { en:'Dec – mid Jun · Peak: Apr – mid Jun', zh:'12月～6月中旬 · 高峰期：4月～6月中旬', 'zh-TW':'12月～6月中旬 · 高峰：4月～6月中旬', ja:'12月〜6月中旬 · 最盛期：4〜6月中旬' },
     size: { en:'3–4kg class monsters', zh:'3kg～4kg级怪物乌贼', 'zh-TW':'3kg～4kg級怪物烏賊', ja:'3〜4kgクラスのモンスター' },
-    tackle: { en:'Tip Run rod · Spinning 2500–3000 · PE0.4–0.6 · Leader 1.5–2m · Egi 40–70g', zh:'TipRun竿 · 纺车2500-3000 · PE0.4-0.6 · 子线1.5-2m · 铅笔饵40-70g', 'zh-TW':'TipRun竿 · 紡車2500-3000 · PE0.4-0.6 · 子線1.5-2m · 鉛筆餌40-70g', ja:'ティップランロッド · スピニング2500〜3000 · PE0.4〜0.6 · リーダー1.5〜2m · エギ40〜70g' },
+    tackle: { en:'Tip Run rod · Spinning 2500–3000 · PE0.4–0.6 · Leader 1.5–2m · Egi 40–70g', zh:'TipRun竿 · 纺车2500-3000 · PE0.4-0.6 · 子线1.5-2m · Egi（鱿鱼用拟饵）40-70g', 'zh-TW':'TipRun竿 · 紡車2500-3000 · PE0.4-0.6 · 子線1.5-2m · Egi 木蝦（魷魚用擬餌）40-70g', ja:'ティップランロッド · スピニング2500〜3000 · PE0.4〜0.6 · リーダー1.5〜2m · エギ40〜70g' },
     for: { en:'Squid fans · Photographers · Foodies', zh:'乌贼爱好者 · 摄影党 · 美食党', 'zh-TW':'烏賊愛好者 · 攝影愛好者 · 美食愛好者', ja:'イカ好き · 写真好き · 食にこだわる方' },
     highlight: { en:'One of the most iconic Okinawa fishing styles', zh:'冲绳最具代表性的钓法之一', 'zh-TW':'沖繩最具代表性的釣法之一', ja:'沖縄を代表するフィッシングスタイルの一つ' },
   },
@@ -4200,7 +4200,7 @@ const FISHING_STYLES = [
     season: { en:'Year-round · Peak: Apr–Jul & Oct–Dec', zh:'全年 · 高峰期：4-7月 / 10-12月', 'zh-TW':'全年 · 高峰：4-7月 / 10-12月', ja:'通年 · 最盛期：4〜7月・10〜12月' },
     size: { en:'10–50kg+', zh:'10kg～50kg+', 'zh-TW':'10kg～50kg+', ja:'10〜50kg超' },
     tackle: { en:'GT rod · Overhead 14000+ · PE5–8 · Popper/Stickbait 180–300mm', zh:'GT竿 · 两轴14000+ · PE5-8 · 浮水饵/水面饵180-300mm', 'zh-TW':'GT竿 · 雙軸14000+ · PE5-8 · 水面餌180-300mm', ja:'GTロッド · オーバーヘッド14000以上 · PE5〜8 · ポッパー・スティックベイト180〜300mm' },
-    for: { en:'Advanced anglers · Overseas anglers · AU / NZ market', zh:'高端玩家 · 海外钓手 · 澳洲/新西兰市场', 'zh-TW':'進階釣手 · 海外釣手 · 澳洲/紐西蘭市場', ja:'上級アングラー · 海外フィッシャー · 豪州・NZ市場' },
+    for: { en:'Experienced anglers ready for big fish · Sport-fishing fans', zh:'有海钓经验、想挑战大鱼的人 · 运动钓爱好者', 'zh-TW':'有海釣經驗、想挑戰大魚的人 · 運動釣愛好者', ja:'海釣り経験があり、大物に挑みたい方 · スポーツフィッシング好きの方' },
     highlight: { en:'World-class sport fishing · Explosive power', zh:'世界级运动钓鱼 · 爆发力极强', 'zh-TW':'世界級運動釣魚 · 爆發力極強', ja:'世界レベルのスポーツフィッシング · 爆発的な引き' },
   },
   {
@@ -4211,8 +4211,8 @@ const FISHING_STYLES = [
     season: { en:'Jul – Nov', zh:'7月～11月', 'zh-TW':'7月～11月', ja:'7〜11月' },
     size: { en:'Over 2 metres · Depth 300–400m', zh:'可超过2米 · 深度300-400m', 'zh-TW':'可超過2米 · 水深300-400m', ja:'2m超え · 水深300〜400m' },
     tackle: { en:'Jigging rod · Spinning 2500–4000 · PE1.5–2 · Leader 2–3m · Jig 250–400g', zh:'Jig竿 · 纺车2500-4000 · PE1.5-2 · 子线2-3m · Jig 250-400g', 'zh-TW':'Jig竿 · 紡車2500-4000 · PE1.5-2 · 子線2-3m · Jig 250-400g', ja:'ジグロッド · スピニング2500〜4000 · PE1.5〜2 · リーダー2〜3m · ジグ250〜400g' },
-    for: { en:'Chinese-speaking market — hairtail is widely recognised', zh:'中文圈市场（大家都认识太刀鱼）', 'zh-TW':'中文圈市場（大家都認識白帶魚）', ja:'中華圏市場。知名度が高い' },
-    highlight: { en:'Recognisable to Chinese-speaking visitors — great table fish', zh:'华人市场必杀技——人人认识，超好吃', 'zh-TW':'華人市場必殺技——人人認識，超好吃', ja:'中華圏での知名度抜群。食べても絶品' },
+    for: { en:'Anglers who want to take on big deep-water fish and enjoy a great fish to eat', zh:'想挑战深海大鱼、也想吃到好鱼的人', 'zh-TW':'想挑戰深海大魚、也想吃到好魚的人', ja:'深場の大物に挑みつつ、おいしい魚も味わいたい方' },
+    highlight: { en:'A long, shimmering silver giant, and delicious to eat', zh:'银光闪闪的长身大鱼，肉质鲜美', 'zh-TW':'銀光閃閃的長身大魚，肉質鮮美', ja:'銀色に輝く細長い大物。身もおいしい' },
   },
   {
     id: 'jigging',
@@ -4222,7 +4222,7 @@ const FISHING_STYLES = [
     season: { en:'Peak: Jan – Jun', zh:'最佳：1月～6月', 'zh-TW':'最佳：1月～6月', ja:'最盛期：1〜6月' },
     size: { en:'Amberjack 5–50kg+', zh:'红甘5-50kg+', 'zh-TW':'紅甘5-50kg+', ja:'カンパチ5〜50kg超' },
     tackle: { en:'Jigging rod · Overhead 6000–8000 · PE2–3 · Leader 1.5m · Jig 150–400g', zh:'Jig竿 · 两轴6000-8000 · PE2-3 · 子线1.5m · Jig 150-400g', 'zh-TW':'Jig竿 · 雙軸6000-8000 · PE2-3 · 子線1.5m · Jig 150-400g', ja:'ジギングロッド · オーバーヘッド6000〜8000 · PE2〜3 · リーダー1.5m · ジグ150〜400g' },
-    for: { en:'Chinese-speaking market · Food lovers', zh:'华人市场 · 吃鱼玩家的天堂', 'zh-TW':'華人市場 · 愛吃魚的釣手天堂', ja:'中華圏市場 · 食へのこだわり派' },
+    for: { en:'Seafood lovers · Anglers after premium table fish', zh:'爱吃鱼的人 · 想钓高级食用鱼的人', 'zh-TW':'愛吃魚的人 · 想釣高級食用魚的人', ja:'魚を食べるのが好きな方 · 高級魚を釣りたい方' },
     highlight: { en:'Premium table fish — amberjack & coral grouper are top-tier ingredients', zh:'吃鱼玩家天堂——红甘和东星斑都是顶级食材', 'zh-TW':'愛吃魚釣手的天堂——紅甘和東星斑都是頂級食材', ja:'カンパチ・スジアラなど高級食材が狙える。食べる楽しみ重視派に最高' },
   },
   {
@@ -4430,17 +4430,17 @@ const FAQS = [
   },
   {
     "q_zh": "怎么付款？预授权是已经扣款了吗？",
-    "a_zh": "私人船海钓采用全额预授权保留预约，活动当天以现金付款为主；其他支付方式请提前确认。预授权只是暂时冻结额度，不是实际付款。其他海钓商品按具体方案确认付款方式。",
+    "a_zh": "私人包船海钓用信用卡做全额预授权来保留预约。预授权只是暂时冻结额度，不是实际付款。其他海钓商品按具体方案确认付款方式。",
     "q_zh-TW": "怎麼付款？預授權是已經扣款了嗎？",
-    "a_zh-TW": "私人船海釣採用全額預授權保留預約，活動當天以現金付款為主；其他支付方式請提前確認。預授權只是暫時凍結額度，不是實際付款。其他海釣商品按具體方案確認付款方式。",
+    "a_zh-TW": "私人包船海釣用信用卡做全額預授權來保留預約。預授權只是暫時凍結額度，不是實際付款。其他海釣商品依具體方案確認付款方式。",
     "q_en": "How do I pay? Has a preauthorization already charged me?",
-    "a_en": "Private-boat sea fishing uses a preauthorization for the full amount to hold your booking, with cash as the main payment method on the activity day. Confirm other payment methods in advance. A preauthorization temporarily holds available funds; it is not an actual payment. Payment methods for other sea-fishing products are confirmed for the specific plan.",
+    "a_en": "Private charters are held with a credit card pre-authorization for the full amount. A pre-authorization only temporarily holds the amount on your card; it is not an actual payment. For other sea-fishing products, the payment method is confirmed for each plan.",
     "q_ja": "支払方法は？事前承認で既に引き落とされていますか？",
-    "a_ja": "貸切船の海釣りは、料金全額分の事前承認で予約を確保し、活動当日は主に現金でお支払いいただきます。他の支払方法は事前にご確認ください。事前承認は利用可能枠を一時的に確保するもので、実際の支払いではありません。その他の海釣り商品の支払方法は各プランに応じて確認します。",
+    "a_ja": "貸切船の海釣りは、クレジットカードで料金全額分の事前承認を行い、予約を確保します。事前承認は利用可能枠を一時的に確保するもので、実際の支払いではありません。その他の海釣り商品の支払方法は各プランに応じて確認します。",
     "q_ko": "어떻게 결제하나요? 사전 승인은 이미 결제된 건가요?",
-    "a_ko": "단독 대절선 바다낚시는 요금 전액에 대한 사전 승인으로 예약을 확보하며 활동 당일 현금 결제가 기본입니다. 다른 결제 방법은 미리 확인해 주세요. 사전 승인은 한도를 일시적으로 확보하는 것이며 실제 결제가 아닙니다. 다른 바다낚시 상품은 해당 상품에 따라 결제 방법을 확인합니다.",
+    "a_ko": "프라이빗 전세 바다낚시는 신용카드로 요금 전액을 사전 승인(가승인)해 예약을 확보합니다. 사전 승인은 카드 한도에서 해당 금액을 일시적으로 묶어 두는 것으로, 실제 결제가 아닙니다. 그 밖의 바다낚시 상품은 플랜에 따라 결제 방법을 확인해 드립니다.",
     "q_th": "ชำระอย่างไร? การกันวงเงินล่วงหน้าคือหักเงินแล้วหรือไม่?",
-    "a_th": "การตกปลาทะเลด้วยเรือเหมาส่วนตัวใช้การกันวงเงินล่วงหน้าเต็มจำนวนค่าบริการเพื่อรักษาการจอง และในวันกิจกรรมชำระเป็นเงินสดเป็นหลัก วิธีชำระอื่นกรุณายืนยันล่วงหน้า การกันวงเงินเป็นเพียงการสำรองวงเงินชั่วคราว ไม่ใช่การชำระเงินจริง ผลิตภัณฑ์ตกปลาทะเลอื่นให้ยืนยันวิธีชำระตามแผนที่เลือก"
+    "a_th": "การตกปลาทะเลด้วยเรือเหมาส่วนตัวจะกันวงเงินบัตรเครดิตเต็มจำนวนค่าบริการเพื่อรักษาการจอง การกันวงเงินเป็นเพียงการสำรองวงเงินชั่วคราว ไม่ใช่การชำระเงินจริง สำหรับบริการตกปลาทะเลอื่นๆ จะยืนยันวิธีชำระเงินตามแต่ละแผน"
   },
   {
     "q_zh": "天气不好或想取消，怎么办？",
@@ -4505,12 +4505,12 @@ const FAQS = [
     "q_ja": "船酔いを防ぐには？",
     "q_ko": "뱃멀미를 어떻게 예방하나요?",
     "q_th": "จะป้องกันอาการเมาเรือได้อย่างไร?",
-    "a_en": "Take motion sickness tablets 1–2 hours before, stay hydrated, eat light, and keep your eyes on the horizon. We can recommend what to grab locally.",
-    "a_zh": "出发前1-2小时服用晕船药，保持补水，吃清淡食物，眼望地平线。我们可以推荐当地的晕船药（成人推荐大白兔）。",
-    "a_zh-TW": "出發前1-2小時服用暈船藥，保持補水，吃清淡食物，眼望地平線。我們可以推薦當地的暈船藥。",
-    "a_ja": "出発1〜2時間前に酔い止めを服用し、水分補給、軽食、水平線を見ることをお勧めします。",
-    "a_ko": "출발 1~2시간 전 멀미약 복용, 수분 보충, 가벼운 식사, 수평선을 바라보세요. 현지에서 구할 수 있는 것을 추천해 드릴 수 있습니다.",
-    "a_th": "รับประทานยาแก้เมาเรือ 1-2 ชั่วโมงก่อน ดื่มน้ำให้เพียงพอ ทานอาหารเบาๆ และมองที่ขอบฟ้า เราแนะนำยาที่หาได้ในท้องถิ่นได้"
+    "a_en": "Take motion sickness tablets 1–2 hours before departure, stay hydrated, eat light, and keep your eyes on the horizon. Motion sickness tablets from any pharmacy are fine, and we can recommend one if you like.",
+    "a_zh": "出发前1-2小时服用晕船药，保持补水，吃清淡食物，眼望地平线。药店买得到的晕船药就可以，需要的话我们也可以帮你推荐。",
+    "a_zh-TW": "出發前1-2小時服用暈船藥，保持補水，吃清淡食物，眼望地平線。藥局買得到的暈船藥就可以，需要的話我們也可以幫您推薦。",
+    "a_ja": "出発1〜2時間前に酔い止めを服用し、水分補給、軽めの食事を心がけ、水平線を見るようにしましょう。酔い止めは薬局で買えるもので大丈夫です。ご希望があればおすすめもお伝えします。",
+    "a_ko": "출발 1~2시간 전에 멀미약을 드시고, 수분을 충분히 섭취하고, 가볍게 식사하고, 수평선을 바라보세요. 멀미약은 약국에서 살 수 있는 것이면 충분하며, 원하시면 추천해 드립니다.",
+    "a_th": "รับประทานยาแก้เมาเรือ 1-2 ชั่วโมงก่อนออกเดินทาง ดื่มน้ำให้เพียงพอ ทานอาหารเบาๆ และมองที่ขอบฟ้า ยาแก้เมาเรือที่ซื้อได้ตามร้านขายยาก็ใช้ได้ หากต้องการ เรายินดีแนะนำให้"
   },
   {
     "q_en": "What languages do you support?",
