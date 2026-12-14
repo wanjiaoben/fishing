@@ -223,3 +223,6 @@ Adds approved English Day 2 (draft 52) and Day 3 (draft 54) as two guide article
 
 ## Muse-1203-40 — 2026-12-03
 Adds approved Traditional Chinese charter comparison (draft 34), home link and sitemap. Per handoff, changes only capacity wording from 最多 12 人 to 一般為 6–10 人（GT 行程為 4 人）; all other prose preserved. Payment/authorization/Worker/settings unchanged. Rollback base 0ac160ad.
+
+
+BR-2026-080 · 2026-12-14：已审定二世古安全新闻及既有入口候选；保留历史公告日期，临发核第3号仍场外关闭。仅内容，无程序/支付/预授权变更，待公网核验。
