@@ -3328,23 +3328,32 @@ refresh();setInterval(refresh,30000);document.addEventListener('visibilitychange
   const frame=document.querySelector('#travel-news iframe');
   if(!frame)return;
   const key='nice_travel_news_language';
-  const normalize=value=>{value=String(value||'').toLowerCase();return /^ja(?:-|$)/.test(value)?'ja':/^(zh|zh-cn|zh-sg|zh-hans)(?:$|-)/.test(value)&&!/^zh-(tw|hk|mo|hant)/.test(value)?'zh-hans':'en'};
+  const normalize=value=>{try{const {language,script,region}=new Intl.Locale(String(value||'en').replaceAll('_','-'));return language==='zh'?(script?script==='Hant':['TW','HK','MO'].includes(region))?'zh-hant':'zh-hans':language}catch(_){return 'en'}};
   let manual='';
   try {manual=sessionStorage.getItem(key)||'';} catch(_){}
-  if(!['en','ja','zh-hans'].includes(manual))manual='';
-  function current(){return manual||normalize(document.documentElement.getAttribute('data-lang')||document.documentElement.lang||(navigator.languages||[])[0]||navigator.language||'en')}
+  const params=new URLSearchParams(location.search);
+  if(!manual)manual=params.get('lang')||params.get('ui')||'';
+  function current(){return normalize(manual||(navigator.languages||[])[0]||navigator.language||'en')}
   function send(){frame.contentWindow.postMessage({type:'nice-travel-language',lang:current(),manual:!!manual},'*')}
   const url=new URL(frame.getAttribute('src'),location.href);
   url.searchParams.set('lang',current());
-  if(manual)url.searchParams.set('manual','1');
+  url.searchParams.set(manual?'manual':'auto','1');
   frame.src=url.href;
   frame.addEventListener('load',send);
-  new MutationObserver(send).observe(document.documentElement,{attributes:true,attributeFilter:['lang','data-lang']});
+  function choose(lang){manual=normalize(lang);try{sessionStorage.setItem(key,manual)}catch(_){}send()}
+  document.addEventListener('click',event=>{
+    const button=event.target.closest('[onclick]');
+    const match=button?.getAttribute('onclick')?.match(/setLang\(['"]([^'"]+)['"]\)/);
+    if(match)choose(match[1]);
+  });
+  document.addEventListener('change',event=>{
+    if(event.target.matches('#lang-select'))choose(event.target.value);
+  });
   addEventListener('message',event=>{
     if(event.source!==frame.contentWindow||!event.data)return;
     if(event.data.type==='nice-travel-ready'){send();return}
-    if(event.data.type!=='nice-travel-manual'||!['en','ja','zh-hans'].includes(event.data.lang))return;
-    manual=event.data.lang;try {sessionStorage.setItem(key,manual)}catch(_){}
+    if(event.data.type!=='nice-travel-manual'||typeof event.data.lang!=='string')return;
+    choose(event.data.lang);
   });
 })();
 </script>
