@@ -229,3 +229,5 @@ BR-2026-080 · 2026-12-14：已审定二世古安全新闻及既有入口候选�
 
 
 BR-2026-081 · 2026-12-14：已审定札幌共乘/滑雪巴士新闻及既有卡片候选；官方与运营页面日期、单程巴士票价已复核。仅内容，无程序/支付/预授权变更，待公网核验。
+
+GPT-1216-NEWS-repos: content-only redistribution candidate for 2 already published December stories, preserving original dates, four-language titles/lead paragraphs/URLs and every existing card. News JSON only; rendering code unchanged. Pending source recheck and GPT-1216-LANG-repos fix before four-language acceptance. Not published.
