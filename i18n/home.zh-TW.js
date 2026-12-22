@@ -256,7 +256,7 @@ window.FISH_I18N=window.FISH_I18N||{};window.FISH_I18N["zh-TW"]={
 "s6.SERVICE_B_PLANS.[5].port":"北谷美國村",
 "s6.SERVICE_B_INFO.tag":"服務B",
 "s6.PRO_GENERAL.payment.body":"信用卡全額預授權",
-"s6.PRO_GENERAL.disclaimer":"⚠️ 我們僅提供預約協調與翻譯服務，海釣活動的營運、安全及保險由船長及船方負責。",
+"s6.PRO_GENERAL.disclaimer":"⚠️ 我們僅提供預約協調服務，海釣活動的營運、安全及保險由船長及船方負責。",
 "s6.buildAlsoSection().title":"同一個漁港還可以玩",
 "s6.buildAlsoSection().note":"可以一起預約，請聯絡我們",
 "s6.buildAlsoSection().cards.[0].title":"紅樹林SUP立槳",
