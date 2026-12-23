@@ -226,7 +226,7 @@ window.FISH_I18N=window.FISH_I18N||{};window.FISH_I18N["ko"]={
 "s6.buildServiceB().cards":"플랜",
 "s6.buildServiceB().general":"모든 전세 요금에는 얼음값과 보험료가 포함되어 있으며, 요금은 수시로 변경될 수 있습니다.",
 "s6.buildServiceB().heading":"전 일정 맞춤 가능",
-"s6.buildServiceB().body":"예약 전에 원하시는 사항을 알려 주세요. 선장님과의 소통과 조율은 저희가 처음부터 끝까지 맡아 드립니다.",
+"s6.buildServiceB().body":"예약 전에 원하시는 사항을 알려 주세요. 저희가 사전에 선장님과 조율해 드립니다.",
 "s6.buildAlsoSection().title":"같은 어항에서 더 즐기기",
 "s6.buildAlsoSection().note":"함께 예약 가능하니 문의해 주세요",
 "s6.buildAlsoSection().cards.[0].title":"맹그로브 스탠드업 패들보드(SUP)",

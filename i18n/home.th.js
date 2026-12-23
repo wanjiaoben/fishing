@@ -226,7 +226,7 @@ window.FISH_I18N=window.FISH_I18N||{};window.FISH_I18N["th"]={
 "s6.buildServiceB().cards":"แผน",
 "s6.buildServiceB().general":"ราคาเหมาลำทั้งหมดรวมค่าน้ำแข็งและค่าประกันแล้ว ราคาอาจเปลี่ยนแปลงได้ตลอดเวลา",
 "s6.buildServiceB().heading":"ปรับแต่งได้ทุกขั้นตอน",
-"s6.buildServiceB().body":"แจ้งความต้องการของคุณก่อนจอง เราจะดูแลการติดต่อประสานงานกับกัปตันให้ตลอดทุกขั้นตอน",
+"s6.buildServiceB().body":"แจ้งความต้องการของคุณก่อนจอง เราจะประสานงานกับกัปตันให้ล่วงหน้า",
 "s6.buildAlsoSection().title":"ที่ท่าเรือประมงเดียวกันยังมีกิจกรรมอื่นอีก",
 "s6.buildAlsoSection().note":"จองพร้อมกันได้ ติดต่อเรา",
 "s6.buildAlsoSection().cards.[0].title":"แพดเดิลบอร์ดยืนพายป่าชายเลน (SUP)",
