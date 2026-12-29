@@ -1260,7 +1260,9 @@ html:not([data-lang]) [data-ja] { display:none; }
 .hero-path-label { color:var(--teal); font-size:.62rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; margin-bottom:.3rem; }
 .hero-path-value { color:rgba(255,255,255,.82); font-size:.78rem; line-height:1.45; }
 .hero-path-note { color:rgba(255,255,255,.54); font-size:.72rem; line-height:1.55; margin-top:.75rem; }
-.hero-btns { display:flex; gap:1rem; flex-wrap:wrap; margin-bottom:2.5rem; }
+.hero-btns { display:flex; gap:1rem; flex-wrap:wrap; margin-bottom:1rem; }
+.hero-next { max-width:640px; margin:0 0 2rem; font-size:.95rem; line-height:1.6; color:rgba(255,255,255,.88); }
+.hero-next a { color:#fff; text-decoration:underline; text-underline-offset:3px; }
 .btn-gold { background:var(--gold); color:var(--deep); padding:.9rem 1.8rem; border-radius:4px; font-weight:700; font-size:.85rem; letter-spacing:.06em; text-transform:uppercase; text-decoration:none; border:none; cursor:pointer; font-family:var(--font-b); transition:all .3s; display:inline-flex; align-items:center; gap:.5rem; }
 .btn-gold:hover { background:var(--gold-lt); transform:translateY(-2px); box-shadow:0 8px 24px rgba(200,164,74,.35); }
 .btn-ghost { background:transparent; color:var(--white); padding:.9rem 1.8rem; border-radius:4px; font-weight:600; font-size:.85rem; letter-spacing:.06em; text-transform:uppercase; text-decoration:none; border:1px solid rgba(255,255,255,.3); transition:all .3s; display:inline-flex; align-items:center; gap:.5rem; cursor:pointer; font-family:var(--font-b); }
@@ -1783,7 +1785,8 @@ footer { background:#030810; border-top:1px solid var(--glass-b); padding:2.5rem
   .hero-sub { margin-bottom:1rem; }
   .hero-path-grid { grid-template-columns:1fr; gap:.5rem; }
   .hero-path-card { padding:.8rem; margin-bottom:1rem; }
-  .hero-btns { margin-bottom:1.5rem; }
+  .hero-btns { margin-bottom:.9rem; }
+  .hero-next { font-size:.88rem; margin-bottom:1.5rem; }
 }
 @media(max-width:480px) {
   .gallery-grid { columns:1; }
@@ -4087,6 +4090,62 @@ const HERO_CONTENT = {
   ]
 };
 
+// HB-1085: one next-step line under the first-screen buttons. zh is the master; [linked sentence, guide prices].
+const HERO_NEXT = {
+ "en": [
+  "Send us your dates, group size and the fish you want to catch, and we will tell you whether a boat can go out and give you a quote.",
+  "Guide prices: half-day private charter from Chatan JPY 80,000 (tackle included); full day JPY 130,000, tackle JPY 10,000 extra per person."
+ ],
+ "zh": [
+  "把日期、人数和想钓的鱼发给我们，我们回复能不能出船和报价。",
+  "参考价：北谷半日包船 8 万日元（含钓具），全日 13 万日元，钓具每人另加 1 万日元。"
+ ],
+ "zh-TW": [
+  "把日期、人數和想釣的魚傳給我們，我們回覆能不能出船和報價。",
+  "參考價：北谷半日包船 8 萬日圓（含釣具），全日 13 萬日圓，釣具每人另加 1 萬日圓。"
+ ],
+ "ja": [
+  "日程・人数・釣りたい魚をお送りください。出船できるかどうかとお見積もりをお返事します。",
+  "参考価格：北谷発の半日貸切は8万円（釣具込み）、1日貸切は13万円、釣具はお一人様1万円追加です。"
+ ],
+ "ko": [
+  "날짜, 인원, 잡고 싶은 어종을 보내 주시면 출항 가능 여부와 견적을 답해 드립니다.",
+  "참고 가격: 차탄 반일 전세 8만 엔(낚시 장비 포함), 종일 13만 엔, 낚시 장비는 1인당 1만 엔 추가."
+ ],
+ "th": [
+  "ส่งวันที่ จำนวนคน และปลาที่อยากตกมาให้เรา เราจะตอบว่าออกเรือได้หรือไม่พร้อมใบเสนอราคา",
+  "ราคาอ้างอิง: เช่าเหมาลำครึ่งวันจาก Chatan 80,000 เยน (รวมอุปกรณ์ตกปลา) เต็มวัน 130,000 เยน อุปกรณ์ตกปลาเพิ่มคนละ 10,000 เยน"
+ ],
+ "de": [
+  "Schicken Sie uns Ihre Termine, die Personenzahl und die Fische, die Sie fangen möchten – wir antworten, ob ein Boot fahren kann, und nennen Ihnen den Preis.",
+  "Richtpreise: Halbtages-Privatcharter ab Chatan 80.000 Yen (inkl. Angelausrüstung), ganzer Tag 130.000 Yen, Angelausrüstung zusätzlich 10.000 Yen pro Person."
+ ],
+ "fr": [
+  "Envoyez-nous vos dates, le nombre de personnes et les poissons que vous souhaitez pêcher : nous vous dirons si une sortie est possible et vous enverrons un devis.",
+  "Prix indicatifs : charter privé demi-journée au départ de Chatan 80 000 yens (matériel de pêche inclus), journée complète 130 000 yens, matériel de pêche en supplément à 10 000 yens par personne."
+ ],
+ "es": [
+  "Envíenos sus fechas, el número de personas y los peces que quiere pescar, y le diremos si el barco puede salir y le daremos un presupuesto.",
+  "Precios de referencia: chárter privado de medio día desde Chatan 80.000 yenes (equipo de pesca incluido), día completo 130.000 yenes, equipo de pesca 10.000 yenes adicionales por persona."
+ ],
+ "da": [
+  "Send os jeres datoer, antal personer og de fisk, I gerne vil fange, så svarer vi, om båden kan sejle, og giver et tilbud.",
+  "Vejledende priser: privat halvdagscharter fra Chatan 80.000 yen (inkl. fiskegrej), heldag 130.000 yen, fiskegrej 10.000 yen ekstra pr. person."
+ ],
+ "it": [
+  "Inviateci le date, il numero di persone e i pesci che volete pescare: vi diremo se la barca può uscire e vi faremo un preventivo.",
+  "Prezzi indicativi: charter privato di mezza giornata da Chatan 80.000 yen (attrezzatura inclusa), giornata intera 130.000 yen, attrezzatura 10.000 yen in più a persona."
+ ],
+ "pt": [
+  "Envie-nos as datas, o número de pessoas e os peixes que quer pescar, e dizemos-lhe se o barco pode sair e enviamos um orçamento.",
+  "Preços de referência: charter privado de meio dia a partir de Chatan 80 000 ienes (equipamento de pesca incluído), dia inteiro 130 000 ienes, equipamento de pesca 10 000 ienes adicionais por pessoa."
+ ],
+ "nl": [
+  "Stuur ons uw data, het aantal personen en de vis die u wilt vangen; wij laten weten of de boot kan uitvaren en sturen een offerte.",
+  "Richtprijzen: privécharter van een halve dag vanuit Chatan 80.000 yen (inclusief hengelmateriaal), hele dag 130.000 yen, hengelmateriaal 10.000 yen extra per persoon."
+ ]
+};
+
 function yen(n) {
   return '¥' + Number(n).toLocaleString('en-US');
 }
@@ -4139,6 +4198,7 @@ function buildHero() {
       <a href="${primaryHref}" class="btn-gold"${primaryAttrs}>${pk(h.btn1, lang)}</a>
       <a href="#plans" class="btn-ghost">${pk(h.btn2, lang)}</a>
     </div>
+    <p class="hero-next"><a href="/en/how-booking-works/?utm_source=home&utm_medium=next_step&utm_campaign=hb1085" data-next-step="how-booking-works">${pk(HERO_NEXT, lang)[0]}</a> ${pk(HERO_NEXT, lang)[1]}</p>
     <div class="hero-stats">
       ${h.stats.map(s => `<div><span class="stat-num">${s.num}</span><div class="stat-label">${pk(s.label, lang)}</div></div>`).join('')}
     </div>`;
